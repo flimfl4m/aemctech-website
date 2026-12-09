@@ -1,0 +1,140 @@
+{
+  "slug": "truvision-640",
+  "category": "thermal-cores",
+  "name": "TruVision 640",
+  "sku": "",
+  "highlights": [
+    "640 × 480",
+    "12 µm",
+    "1× – 8× zoom",
+    "USB 3.0 streaming",
+    "12.5 g",
+    "21 × 21 × 19 mm"
+  ],
+  "specs": [
+    {
+      "title": "Imaging",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "640 × 480",
+          "key": "detector"
+        },
+        {
+          "label": "Pixel pitch",
+          "value": "12 µm",
+          "key": "pixel_pitch"
+        },
+        {
+          "label": "Spectral range",
+          "value": "LWIR 8 µm – 14 µm",
+          "key": "spectral_range"
+        },
+        {
+          "label": "Non-uniformity correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Frame rate",
+          "value": "Up to 60 Hz"
+        },
+        {
+          "label": "Digital zoom",
+          "value": "1× – 8× continuous"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Full overlay with every frame"
+        }
+      ]
+    },
+    {
+      "title": "Integration",
+      "rows": [
+        {
+          "label": "Video channels",
+          "value": "CMOS, LVDS or USB",
+          "key": "interface"
+        },
+        {
+          "label": "Control channels",
+          "value": "UART or USB"
+        },
+        {
+          "label": "Peripheral channels",
+          "value": "I2C or SDIO"
+        },
+        {
+          "label": "Storage",
+          "value": "External via SDIO"
+        },
+        {
+          "label": "Recording",
+          "value": "Video and still image"
+        },
+        {
+          "label": "USB streaming",
+          "value": "30 FPS USB 3.0"
+        },
+        {
+          "label": "Wi-Fi streaming",
+          "value": "Over SDIO"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Size",
+          "value": "21 × 21 × 19 mm",
+          "key": "dimensions"
+        },
+        {
+          "label": "Weight",
+          "value": "12.5 g",
+          "key": "weight"
+        }
+      ]
+    },
+    {
+      "title": "Environment",
+      "rows": [
+        {
+          "label": "Operating temperature",
+          "value": "−40 °C to +85 °C"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "−50 °C to +105 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_08_640-320-thermal-core-800x800-contrast1-1.webp",
+      "alt": "TruVision 640 thermal core, front three-quarter view"
+    },
+    {
+      "file": "2024_08_truevision-core-1280.webp",
+      "alt": "The small TruVision core beside a TruVision 1280 and a 1-euro coin for scale"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-640-pro",
+    "truvision-640-9-kit",
+    "truvision-640-19-kit",
+    "truvision-320"
+  ],
+  "summary": "A 640 × 480 thermal core with 1× – 8× continuous digital zoom, Wi-Fi streaming over SDIO and 30 FPS USB 3.0 streaming.",
+  "description_md": "The Erglon TruVision 640 Thermal Core has a high-resolution array format of 640 × 480 pixels and a continuous digital zoom of 1× – 8×, for a clear and precise image even from a distance.\n\nBuilt-in non-uniformity correction keeps the image clear, and the symbol overlay provides a full overlay with every frame, giving you all the information you need at a glance. Footage is stored externally via SDIO, with video and still recording.\n\nStreaming options include Wi-Fi streaming over SDIO and 30 FPS USB 3.0 streaming, so you can view your footage in real time. Control channels are UART or USB, peripheral channels I2C or SDIO, and video channels CMOS, LVDS or USB.\n\n## Options\n\n- Battery charging\n- USB and Wi-Fi video streaming\n- Graphic shot counter and graphic compass\n- On-screen controls and guided reticles\n\n## Core features\n\n- **Compact:** low weight (only 12.5 grams) and small dimensions (21 × 21 × 19 mm)\n- **8 display palette styles**\n- **Long detection range:** human detection up to 3900 m when equipped with a 75 mm lens\n- **Built-in PiP** (picture in picture) mode\n- **Energy saving**\n- **Wi-Fi streaming**\n- **Quick start-up:** below 3 seconds",
+  "sort_order": 40
+}

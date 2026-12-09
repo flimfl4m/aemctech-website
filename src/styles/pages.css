@@ -1,0 +1,65 @@
+/* ENGINEERING, MARKETS, ABOUT AND THE TECHNOLOGY NOTES. */
+
+/* A drawing that stays in view beside the points it acts out. The point being read is the one at 45% of the screen. */
+.duo { display: grid; } .duo__art { position: sticky; top: 0; z-index: 2; min-width: 0; align-self: start; transition: top 0.4s var(--slide); }
+.pts { display: grid; } .pts li { position: relative; padding: 1.6rem 0 1.6rem 1.35rem; display: grid; gap: 0.6rem; align-content: start; }
+.pts li::before { content: ''; position: absolute; left: 0; top: 1.6rem; bottom: 1.6rem; width: 3px; border-radius: 2px; background: linear-gradient(var(--rule), var(--rule)); } .pts li::after { content: ''; position: absolute; left: 0; top: 1.6rem; bottom: 1.6rem; width: 3px; border-radius: 2px; background: linear-gradient(#7b2fa0, #db4a5b 40%, #f8a800); transform: scaleY(0); transform-origin: 50% 0; transition: transform 0.45s var(--slide); } .pts li.is-now::after { transform: none; }
+.pts :is(h3, h4) { font-size: clamp(1.3rem, 1.9vw, 1.75rem); color: var(--dim); transition: color 0.25s; } .pts .is-now :is(h3, h4) { color: var(--fg); } .pts p { color: var(--dim); transition: color 0.25s; max-width: 34em; } .pts .is-now p { color: var(--tx); } html:not(.js) .pts li > * { color: var(--fg); }
+.duo__lt { font: 600 1.0625rem/1.4 var(--font-sans); letter-spacing: 0; color: var(--dim); padding-block: 1.5rem 0.5rem; } .duo__end { margin-top: 1.5rem; padding-left: 1.35rem; display: grid; gap: 1.75rem; justify-items: start; }
+@media (max-width: 63.99rem) {
+  /* Phones and tablets: the drawing keeps the top third, on a ground of its own, so the words pass under it. */
+  .duo__art { margin-inline: calc(var(--gut) * -1); padding: 10px var(--gut); background: var(--paper); --sth: 31svh; --sth: round(down, 31svh, 2px); } html.head-in .duo__art { top: var(--head); } /* A whole number of pixels: a sticky layer with a broken edge shows a hairline. */ .duo__stage { height: var(--sth); min-height: 184px; display: grid; place-items: center; } .duo__stage.set { padding: 10px; } .duo__stage .art, .duo__stage .sch { width: min(100%, calc((31svh - 20px) * var(--ar, 1.25))); }
+  .eng.night .duo__end { padding-bottom: 3.5rem; } .pts { gap: 9svh; } .pts li { padding-block: 0.75rem; } .pts li::before, .pts li::after { top: 0.75rem; bottom: 0.75rem; }
+}
+@media (min-width: 64rem) {
+  .duo { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2.5rem, 4.5vw, 5rem); } .duo--flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); } .duo--flip .duo__art { order: 2; }
+  .duo__text, .say { position: relative; z-index: 3; } .duo__art { height: min(100svh, 56rem); top: max(0px, 50svh - 28rem); display: grid; align-content: center; padding-block: 1.5rem; } .duo__stage.set { height: min(42rem, 78svh, 54vw); display: grid; place-items: center; padding: 1.5rem; } .duo__stage.set .art { width: min(100%, calc((min(42rem, 78svh, 54vw) - 3rem) * 1.25)); }
+  .duo__text { padding-block: 14svh 0; } .pts li { padding-block: clamp(1.75rem, 5svh, 3rem); } .pts li::before, .pts li::after { top: clamp(1.75rem, 5svh, 3rem); bottom: clamp(1.75rem, 5svh, 3rem); } .duo__end { padding-bottom: 20svh; }
+}
+
+/* At night the pool of light stands behind the drawing and stays with it. */
+:is(.eng, .note).night { background-image: none; overflow: clip; } .night .duo__art { isolation: isolate; } .night .duo__art::before { content: ''; position: absolute; z-index: -1; inset: -6% -24% -6% -20%; background: radial-gradient(closest-side, #23407f 0, #14275a 36%, #0a1633 70%, transparent); pointer-events: none; }
+@media (max-width: 63.99rem) { .night .duo__art { background: var(--night); } .night .duo__art::before { inset: 0; } /* Words pass under the drawing softly, not cut. */ .duo__art::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 1.5rem; background: linear-gradient(var(--under, var(--paper)), transparent); pointer-events: none; } .night .duo__art { --under: var(--night); } }
+
+.scene { position: relative; width: 100%; height: 100%; } .scene picture { position: absolute; left: 3%; right: 3%; top: 50%; translate: 0 -50%; } .scene img { width: 100%; height: auto; display: block; } .scene canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; } .scene[data-live] > canvas { opacity: 1; } .scene[data-live] picture { visibility: hidden; }
+.scene__heat { position: absolute; left: 0; top: 0; box-shadow: 0 0 0 2px #fff; } .scene__heat span { position: absolute; left: 0.75rem; bottom: 0.6rem; font: 600 0.9rem/1.2 var(--font-sans); color: #fff; } /* On a small stage the caption takes two lines inside the frame. */
+
+/* Engineering */
+.eng-top { min-height: max(100svh, 38rem); display: grid; overflow: clip; --px: 64%; --py: 44%; --ph: 54%; } .eng-top__pic { position: absolute; } .eng-top__pic img { width: 100%; height: auto; }
+.eng-top__in { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem; width: 100%; padding-block: calc(var(--head) + 1.5rem) 1.5rem; } .eng-top .lead { margin-top: 1.5rem; max-width: 24em; color: var(--lead); }
+.eng-top__go { display: grid; } .eng-top__go a { display: flex; align-items: center; min-height: 2.9rem; line-height: 1.35; font-weight: 600; color: #fff; text-decoration: underline 1px rgb(255 255 255 / 0.45); text-underline-offset: 0.35em; } @media (hover: hover) { .eng-top__go a:hover { text-decoration-color: #fff; } }
+@media (max-width: 63.99rem) { .eng-top { --py: 50%; --ph: 40%; min-height: 100svh; } .eng-top__pic { left: 10%; width: min(118vw, 150svh - 46rem); bottom: 13.75rem; } .eng-top__in { justify-content: start; } .eng-top__go { margin-top: auto; } }
+/* A short phone: the boards keep at least 80% of the width, and the opener grows by what that adds to their height (1544/2000), so they still start under the words. */
+@media (max-width: 63.99rem) and (max-aspect-ratio: 3/4) { .eng-top { min-height: calc(100svh + max(0px, 80vw - 150svh + 46rem) * 0.772); } .eng-top__pic { width: min(118vw, max(80vw, 150svh - 46rem)); } }
+@media (min-width: 64rem) { .eng-top__pic { left: 50%; width: min(68vw, 117svh, 84rem); top: 47%; translate: 0 -50%; } .eng-top__in { justify-content: end; padding-bottom: 2.75rem; gap: 11svh; } .eng-top__go { grid-template-columns: auto auto; justify-content: start; gap: 0 3rem; } } @media (min-width: 100rem) { .eng-top__pic { left: 53%; } }
+.eng { padding-block: var(--sec); } .eng + .eng { padding-top: 0; } .eng.night { --px: 30%; --py: 50%; padding-bottom: 0; } .eng.night + .eng { padding-top: var(--sec); }
+.eng__head { position: relative; z-index: 3; display: grid; gap: 1.5rem; margin-bottom: 1.5rem; } @media (min-width: 64rem) { .eng__head { grid-template-columns: 1.15fr 1fr; gap: 4rem; align-items: end; } }
+@media (min-width: 64rem) { .eng .duo__stage:has(.scene) { height: min(90svh, 52rem); margin-left: calc(var(--gut) * -0.6); } }
+.eng__wide { margin-top: 2.75rem; padding: clamp(1rem, 4vw, 4rem) clamp(0.25rem, 8vw - 2rem, 9rem); } .eng__say { margin-top: 2.75rem; }
+
+/* Markets */
+.mkt-list { display: grid; gap: var(--gap); padding-bottom: var(--sec); } .market { display: grid; gap: 1.5rem clamp(2.5rem, 5vw, 6rem); padding: clamp(1.4rem, 4.2vw, 4.5rem); align-items: center; scroll-margin-top: 1rem; } .market__text { display: grid; gap: 1.1rem; justify-items: start; } .market__art { min-width: 0; } .market h2 { font-size: clamp(2.1rem, 3.7vw, 3.6rem); }
+@media (min-width: 64rem) { .market { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); min-height: min(86svh, 50rem); } .market--xray { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); } .market--xray .market__art { order: 2; } }
+
+/* About */
+.about-top { min-height: max(100svh, 38rem); display: grid; overflow: clip; } .about-top__pic { position: absolute; } .about-top__pic img { width: 100%; height: auto; } .about-top__in { position: relative; z-index: 1; display: flex; flex-direction: column; width: 100%; padding-block: calc(var(--head) + 1.5rem) clamp(2rem, 6svh, 4rem); gap: 1.75rem; } .about-top .statement { max-width: 15.5em; }
+@media (max-width: 63.99rem) { .about-top { --py: 48%; } .about-top__pic { width: min(97vw, 58svh); left: 50%; top: 50%; translate: -50% -54%; } .about-top .statement { margin-top: auto; } }
+@media (min-width: 64rem) { .about-top__pic { width: min(52vw, 108svh, 56rem); right: max(0.5vw, calc(50vw - 53rem)); top: 50%; translate: 0 -48%; } .about-top__in { justify-content: end; } }
+.say li { max-width: 18em; } .about-say { padding-top: var(--sec); }
+@media (max-width: 63.99rem) { .say { display: grid; gap: 14svh; padding-block: 2.5rem; } }
+@media (min-width: 64rem) { .duo--say .duo__stage { height: min(38rem, 72svh, 48vw); } .say { padding-block: 22svh 46svh; display: grid; gap: 26svh; align-content: start; } }
+.ideas { display: grid; gap: 2.25rem clamp(2rem, 4vw, 4rem); } .ideas li { display: grid; gap: 0.75rem; align-content: start; } @media (min-width: 40rem) { .ideas { grid-template-columns: 1fr 1fr; } } @media (min-width: 72rem) { .ideas { grid-template-columns: repeat(4, 1fr); } }
+.since { padding-block: clamp(3.5rem, 7vw, 6rem); overflow: clip; } .since__in { display: grid; gap: 2rem 4rem; align-items: end; } .since__n { font: 740 min(34.4vw, 33.4rem)/0.72 var(--font-display); letter-spacing: -0.07em; color: var(--ink); margin-left: -0.06em; grid-column: 1 / -1; } .since picture { display: block; margin-top: -14%; } .since img { width: 100%; height: auto; } .since figcaption { margin-top: 1.25rem; display: flex; align-items: center; gap: 0.9rem; } .since figcaption::before { content: ''; width: 2.25rem; height: 1px; background: currentcolor; opacity: 0.6; } .since blockquote { color: var(--ink); }
+@media (min-width: 64rem) { .since__in { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .since picture { margin-top: -24%; } .since figure { padding-bottom: 2rem; } }
+
+/* The technology notes */
+.note-top { overflow: clip; } .note-top.set-dark { background-color: var(--night); } .note-top__in { display: grid; gap: 1.5rem; padding-block: calc(var(--head) + 1.5rem) 2rem; } .note-top .crumb { margin-top: 0; } .note-top h1 { margin-top: 0.75rem; } .note-top .lead { margin-top: 1.5rem; max-width: 27em; } .note-top picture, .note-top .art { display: block; justify-self: center; width: min(100%, 60svh); } .note-top img { width: 100%; height: auto; }
+@media (min-width: 64rem) { .note-top__in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; min-height: max(100svh, 38rem); padding-bottom: 3rem; } .note-top picture, .note-top .art { width: 100%; } .note-top h1 { font-size: clamp(3.4rem, 6vw, 6.4rem); } }
+.note-more { padding-block: clamp(3.5rem, 7vw, 6.5rem); } .note-more .statement { max-width: 31em; font-size: clamp(1.35rem, 2.1vw, 2.1rem); line-height: 1.3; }
+.note { --px: 30%; } .note--soc { padding-top: var(--sec); } .note .sec-head { margin-bottom: 1rem; position: relative; z-index: 3; } .note__head { display: grid; gap: 1.25rem; } .note__of { margin-top: 0.75rem; color: var(--dim); } .note__all .note__of { margin: 0 0 1rem; }
+@media (max-width: 63.99rem) { .note .duo__stage .sch { --ar: 1.43; } .note--soc .duo__stage { height: auto; min-height: 0; } .note--soc .duo__stage .sch { width: 100%; } .duo__stage .soc, .duo__stage .note__of { display: none; } .note-top .art--module { width: min(92%, 60svh); justify-self: start; } .note__all { padding-block: 0 3.5rem; } .note .duo__end { padding-block: 0.5rem 3.5rem; } .note__head { margin: 1rem 0 2rem; } }
+@media (min-width: 64rem) { .note .duo { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .note .duo__text { padding-block: 24svh 0; } .note__head { margin-bottom: 12svh; } .note--soc .duo__text { padding-top: 22svh; } .note--soc .duo__end .lead { font-size: 1.0625rem; line-height: 1.6; } .note .pts { gap: 13svh; } .note--soc .duo { gap: 2.5rem; } }
+@media (min-width: 64rem) and (max-width: 79.99rem) { .note--soc .duo__stage .soc, .note--soc .duo__stage .note__of { display: none; } .note--soc .soc-mini .soc__b { min-height: 6.5rem; font-size: 1.15rem; } .note__all { padding-bottom: var(--sec); } }
+@media (min-width: 80rem) { .note--soc .duo { grid-template-columns: minmax(54.2rem, 2.9fr) minmax(0, 1fr); } .note--soc .soc-mini, .note__all { display: none; } }
+/* Room for the cards only while they come: once they are there, the rail is as tall as they are. */
+.note-rail[aria-busy='true'] { min-height: 27rem; } .note-rail--oled-displays[aria-busy='true'] { min-height: 54rem; }

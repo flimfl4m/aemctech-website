@@ -1,0 +1,391 @@
+/* THE SHARED SHELL. Page files: home.css, pages.css, plain.css, published.css, news.css, drawings.css. Nothing in here belongs to one page.
+
+   GROUNDS (each also sets --g ground, --fg headings, --tx text, --lead, --dim small text, --rule, --acc links, --btn2 second button, --focus, --here the heat line as a "you are here" mark: background: var(--here))
+   .night        night stage. The pool of light: --px --py (70% 46%), its size --pw --ph (58% 66%). Give the section data-ground="night".
+   .night--end   a night section that stands on the footer: its pool is high, its bottom edge is flat night, so there is no seam.
+   .set          light studio set for real product photos. Text on it: ink or body; links #1F4DC4.   .set-dark   for displays, which make their own light.
+   .sheet        white sheet with a shadow, 28px corners: forms and summaries only.
+   ATTRIBUTES    data-ground="night|light" on a section: the header reads the one under it. The page module exports `ground = 'night'` if it opens on night.
+                 data-reveal: a picture, tile or card rises once as it comes in (.pub-card and .pub-post__img do so by themselves). Never on text.
+                 data-dock="off": the phone dock stays away while this is on screen. id="quote": the section with the page's form; every quote button goes there.
+   LAYOUT        .wrap  .sec  .sec-head (heading to content 2.75rem)  .sec-head--split (title left, lead right)  .sec-head--row (title left, link right)  .stage-box (rounded, 28px)
+   TYPE          h1 h2 h3  .h1-product  .lead  .statement  .figures (<Figures items>)  .small  .crumb  .num (tabular figures in Archivo)
+   PARTS         <PageHead title lead actions crumb/>  .btn .btn--primary .btn--small .btns  .link  .go (<Go>)  .plate (with .set or .set-dark; .cut for a cut-out's shadow)
+                 .tile (a rounded link: .tile__art holds the picture, .tile__text the words)  .closing (<Closing title text/>, <HeatTrace/>)
+   FORMS         useForm  <Field> <Consent> <Count errors/> <Honeypot/> <Fail/>  <Swap done message>form</Swap>  <Done title>
+   PRESS         every a, button and summary gives way to .97 while pressed. A component that sets its own `transition` adds var(--press) to the list. */
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/preflight.css' layer(base);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import './tokens.css';
+@source '../pages/**/*.tsx';
+@source '../components/**/*.tsx';
+@source '../app/**/*.tsx';
+@source '../schematics/**/*.tsx';
+
+:root {
+  /* Plex Mono belongs to the admin. Here only <pre> has it. */
+  --font-mono: var(--font-sans);
+  --blueprint: var(--night); --navy: var(--night);
+  --sec: clamp(5rem, 9vw, 8.5rem); --gap: 0.75rem; --r-l: 22px; --r-m: 18px; --r-s: 12px;
+  --press: scale 0.25s var(--slide);
+  --shadow: 0 1px 2px rgb(10 24 48 / 0.05), 0 24px 48px -28px rgb(10 24 48 / 0.28);
+  --lead: var(--body); --btn2: rgb(10 24 48 / 0.07); --btn2-on: rgb(10 24 48 / 0.14); --focus: var(--blue);
+  /* The heat line as a "you are here" mark. Its pale end is lost on a light ground and its navy end at night, so each ground shows the other 82%. */
+  --here: var(--heat) 0 0 / 122% 100%;
+}
+@media (min-width: 48rem) { :root { --gap: 1rem; --r-l: 28px; } }
+
+@layer base {
+  html { background: var(--paper); color: var(--body); font-family: var(--font-sans); font-size: 100%; line-height: 1.6; -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; text-rendering: optimizeLegibility; }
+  /* Between two pages: the color of the ground that comes next. */
+  html[data-room='night'] { background: var(--night); }
+  html.is-locked { overflow: hidden; }
+  body { min-height: 100svh; overflow-x: clip; font-size: 1.0625rem; }
+  main { background: var(--paper); min-height: 60svh; }
+  h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; color: var(--fg); text-wrap: balance; overflow-wrap: break-word; }
+  h1 { font-size: clamp(min(2.9rem, 12vw), 6.6vw, 7rem); font-weight: 740; letter-spacing: -0.04em; line-height: 0.95; }
+  h2 { font-size: clamp(2.1rem, 4.4vw, 4.25rem); letter-spacing: -0.03em; line-height: 1.02; }
+  h3, h4 { font-size: clamp(1.25rem, 1.75vw, 1.6rem); letter-spacing: -0.022em; line-height: 1.15; }
+  p { text-wrap: pretty; }
+  a { color: inherit; text-decoration: none; }
+  strong { font-weight: 600; color: var(--fg); }
+  pre { font-family: 'Plex Mono', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+  [tabindex='-1']:focus { outline: none; }
+  ::selection { background: var(--blue-deep); color: #fff; }
+  img, svg { max-width: 100%; }
+  button { cursor: pointer; }
+  [id] { scroll-margin-top: calc(var(--head) + 1.5rem); }
+}
+/* Zero weight, so any component may say it differently. */
+:where(a, button, summary) { transition: var(--press), color 0.16s, background-color 0.16s; }
+:where(a, button, summary, .tile, .pub-card, .pub-post):where(:active, :has(a:active)):where(:not([disabled], [aria-disabled='true'], nav)) { scale: 0.97; transition-duration: 0.08s; }
+/* A card gives way as one piece, not its link a second time. */
+:where(.tile, .pub-card, .pub-post) :where(a:active) { scale: 1; }
+
+.night, .on-blueprint { --g: var(--night); --here: var(--heat) 100% 0 / 122% 100%; --fg: #fff; --tx: #c9d5f2; --lead: #dbe4fa; --dim: #a9b8da; --rule: #2a3a68; --acc: var(--sky); --btn2: rgb(234 240 255 / 0.12); --btn2-on: rgb(234 240 255 / 0.22); --focus: var(--sky); background-color: var(--night); color: var(--tx); }
+.night { position: relative; background-image: radial-gradient(var(--pw, 95%) var(--ph, 40%) at var(--px, 70%) var(--py, 46%), #23407f 0, #122453 34%, #0a1633 62%, var(--night) 100%); }
+@media (min-width: 48rem) { .night { --pw: 58%; --ph: 66%; } }
+.night--end { --py: 22%; }
+.set { --g: #dfe6f0; --here: var(--heat) 0 0 / 122% 100%; --fg: var(--ink); --tx: var(--body); --lead: var(--body); --dim: var(--body); --rule: #b4c0d3; --acc: var(--link-set); --btn2: rgb(10 24 48 / 0.08); --btn2-on: rgb(10 24 48 / 0.15); --focus: var(--link-set); color: var(--tx); background: radial-gradient(80% 34% at 50% 82%, rgb(255 255 255 / 0.85), transparent), linear-gradient(#e9eef5, #d6dfeb 58%, #e4eaf3 86%, #e9eef5); }
+.set-dark { --g: var(--night); --here: var(--heat) 100% 0 / 122% 100%; --fg: #fff; --tx: #dbe4fa; --lead: #dbe4fa; --dim: #dbe4fa; --rule: #3a5393; --acc: #fff; --btn2: rgb(234 240 255 / 0.14); --btn2-on: rgb(234 240 255 / 0.24); --focus: var(--sky); color: var(--tx); background: radial-gradient(62% 64% at 50% 44%, #2a478c 0, #172c60 42%, #0a1635 82%, #081128 100%); }
+.sheet { --g: #fff; --here: var(--heat) 0 0 / 122% 100%; --fg: var(--ink); --tx: var(--body); --lead: var(--body); --dim: var(--graphite); --rule: var(--hair); --acc: var(--blue-deep); --btn2: rgb(10 24 48 / 0.07); --btn2-on: rgb(10 24 48 / 0.14); --focus: var(--blue); color: var(--tx); background: #fff; border-radius: var(--r-l); box-shadow: var(--shadow); padding: clamp(1.25rem, 2.6vw, 2.5rem); }
+
+html.is-fallback #root { visibility: hidden; }
+.no-js-only { display: none; }
+html:not(.js) .no-js-only { display: block; }
+html:not(.js) .js-only { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.skip { position: fixed; left: 1rem; top: -6rem; z-index: 200; background: var(--blue-deep); color: #fff; padding: 0.75rem 1.25rem; font-weight: 600; border-radius: var(--r-s); }
+.skip:focus { top: 1rem; }
+
+/* ---------------------------------------------------------------- layout and type */
+.wrap { width: 100%; max-width: 96rem; margin-inline: auto; padding-inline: var(--gut); }
+.sec { padding-block: var(--sec); position: relative; }
+/* A section with its own wide padding lands with its edge at the edge of the screen. */
+.sec[id], .night[id], .eng[id] { scroll-margin-top: 0; }
+.stage-box { border-radius: var(--r-l); overflow: clip; }
+.lead { font-size: clamp(1.1rem, 1.45vw, 1.35rem); line-height: 1.5; max-width: 34em; }
+p.lead { color: var(--lead); }
+.small, .mono, .pub-index { font-size: 0.95rem; line-height: 1.5; color: var(--dim); font-variant-numeric: tabular-nums; }
+.pub-index { margin-bottom: 0.7rem; }
+.num { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--fg); }
+.h1-product { font-size: clamp(2.4rem, 4.6vw, 4.4rem); }
+.statement { font: 680 clamp(1.5rem, 2.7vw, 2.7rem)/1.2 var(--font-display); letter-spacing: -0.026em; color: var(--fg); max-width: 24em; text-wrap: pretty; }
+.sec-head { display: grid; gap: 1.1rem; margin-bottom: 2.75rem; }
+.sec-head--row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; }
+@media (min-width: 64rem) { .sec-head--split { grid-template-columns: 1.15fr 1fr; gap: 4rem; align-items: end; } }
+.page-head, .page-hero { padding-top: calc(var(--head) + 3.5rem); padding-bottom: 3rem; position: relative; }
+.page-head__in { display: grid; gap: 1.5rem; }
+.page-head__r { display: grid; gap: 1.5rem; justify-items: start; }
+.page-hero .lead { margin-top: 1.5rem; }
+@media (max-width: 47.99rem) { .page-head, .page-hero { padding-top: calc(var(--head) + 2rem); padding-bottom: 2.25rem; } }
+/* Both start at the top, so the name stands at the same height on every page, however long the text beside it. */
+@media (min-width: 64rem) { .page-head__in { grid-template-columns: 1.25fr 1fr; gap: 4rem; align-items: start; } .page-head__r { padding-top: 0.55rem; } .page-head__in:has(.crumb) .page-head__r { padding-top: 2.3rem; } }
+.crumb { display: flex; flex-wrap: wrap; gap: 0 1.25rem; align-items: center; min-height: 2.75rem; margin-top: -1rem; font-weight: 600; color: var(--dim); }
+.crumb a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--acc); }
+.figures { display: flex; flex-wrap: wrap; gap: 1rem clamp(1.5rem, 3.2vw, 3.25rem); }
+.figures div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.figures dd { font: 700 clamp(1.15rem, 1.75vw, 1.7rem)/1.15 var(--font-display); letter-spacing: -0.025em; font-variant-numeric: tabular-nums; color: var(--fg); white-space: nowrap; }
+.figures dt { font-size: 0.95rem; color: var(--dim); }
+.unavailable { padding-block: clamp(3rem, 7vw, 6rem); display: grid; gap: 1rem; }
+.unavailable h2 { font-size: clamp(1.5rem, 2.6vw, 2.3rem); }
+.notice { margin-block: 1.25rem; padding: 0.9rem 1.2rem; border-radius: var(--r-s); background: #dff2e9; color: var(--ink); font-weight: 600; }
+
+/* Text written in the admin: product descriptions, posts, legal pages. */
+.pub-prose { display: grid; gap: 1.05rem; max-width: 44rem; }
+.pub-prose h2 { font-size: clamp(1.5rem, 2.3vw, 2rem); margin-top: 1.5rem; }
+.pub-prose h3 { margin-top: 0.75rem; }
+.pub-prose ul, .pub-prose ol { display: grid; gap: 0.5rem; padding-left: 1.5rem; }
+.pub-prose li { position: relative; }
+.pub-prose ul > li::before { content: ''; position: absolute; left: -1.3rem; top: 0.62em; width: 6px; height: 6px; border-radius: 2px; background: var(--acc); }
+.pub-prose ol { list-style: decimal; }
+.pub-prose blockquote { font: 600 1.35rem/1.35 var(--font-display); letter-spacing: -0.015em; color: var(--fg); }
+.pub-prose pre { font-size: 0.9rem; line-height: 1.5; background: #fff; border-radius: var(--r-s); padding: 1rem 1.25rem; overflow-x: auto; }
+
+/* ---------------------------------------------------------------- buttons and links */
+.btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.7rem; min-height: 3.375rem; padding: 0.6rem 1.65rem; font: 600 1.03rem/1.2 var(--font-sans); color: var(--fg); background-color: var(--btn2); border-radius: var(--r-s); overflow: clip; text-align: center; white-space: nowrap; }
+.btn:focus-visible { border-radius: var(--r-s); }
+.btn::after { content: ''; position: absolute; inset: auto 0 0; height: 3px; background: var(--heat); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.35s var(--slide); }
+.btn--primary { background-color: var(--blue-deep); color: #fff; }
+.btn:active { background-color: var(--btn2-on); }
+.btn--primary:active { background-color: #1a43ad; }
+.btn--small { min-height: 2.75rem; padding: 0.5rem 1.2rem; font-size: 0.97rem; }
+.btn:is([disabled], [aria-disabled='true']) { opacity: 0.65; cursor: progress; }
+.btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.link, .pub-prose a, .pub-more a { color: var(--acc); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.24em; }
+/* A link inside a line of text cannot scale: its line thickens instead. */
+:is(.link, .pub-prose a, .pub-more a):active { text-decoration-thickness: 2px; }
+.go { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--acc); font-weight: 600; }
+.arrow { flex: none; width: 1.35em; height: 0.68em; transition: transform 0.35s var(--slide); }
+:active > .arrow, .tile:active .arrow { transform: translateX(5px); }
+@media (hover: hover) {
+  .btn:hover { background-color: var(--btn2-on); }
+  .btn--primary:hover { background-color: #1f4dc4; }
+  .btn--primary:hover::after { transform: none; }
+  .link:hover, .pub-prose a:hover, .pub-more a:hover { text-decoration-thickness: 2px; }
+  :is(a, button):hover > .arrow, .tile:hover .arrow { transform: translateX(5px); }
+}
+.btn--primary:focus-visible::after { transform: none; }
+@media (pointer: coarse) { .link--tap, .pub-more a, .facts-list a, .foot li a, .foot address a { display: inline-flex; align-items: center; min-height: 2.75rem; } }
+
+/* ---------------------------------------------------------------- plates and tiles */
+.plate { position: relative; display: grid; place-items: center; border-radius: var(--r-m); overflow: clip; }
+.plate > img { width: 84%; height: 84%; object-fit: contain; }
+.cut { filter: drop-shadow(0 18px 16px rgb(10 24 48 / 0.26)) drop-shadow(0 3px 4px rgb(10 24 48 / 0.2)); }
+.tile { position: relative; display: flex; flex-direction: column; justify-content: flex-end; border-radius: var(--r-l); overflow: clip; isolation: isolate; min-width: 0; }
+.tile:focus-visible { border-radius: var(--r-l); }
+.tile__art { position: absolute; inset: 0; z-index: -1; }
+.tile__art img, .tile__art canvas { width: 100%; height: 100%; object-fit: cover; }
+.tile__art, .plate > img { transition: transform 0.7s var(--slide); }
+.tile__text { padding: clamp(1.25rem, 2.2vw, 2.1rem); display: grid; gap: 0.5rem; }
+@media (hover: hover) { .tile:hover .tile__art, a:hover > .plate > img { transform: scale(1.04); } }
+
+/* ---------------------------------------------------------------- header */
+/* The words change color in one step while the bar behind them is half-way, so at no moment are both the same gray. */
+.head { --fg: var(--ink); position: fixed; inset: 0 0 auto; z-index: 60; height: var(--head); color: var(--fg); transition: transform 0.4s var(--slide), color 0s 0.08s; }
+/* Paper at 94% or night at 92%. What passes behind is blurred too, or large headings would show through as ghosts.
+   It is a layer of its own, below the phone menu: that sheet comes down over it and lifts off it, with the words of the header always on top. */
+.bar { position: fixed; inset: 0 0 auto; z-index: 54; height: var(--head); background: rgb(244 246 250 / 0.94); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); opacity: 0; pointer-events: none; transition: transform 0.4s var(--slide), opacity 0.3s, background-color 0.16s; }
+.head[data-solid] + .bar { opacity: 1; transition-duration: 0.4s, 0.1s, 0.16s; }
+.head[data-ground='night'], .head[data-menu=''] { --fg: #fff; --here: var(--heat) 100% 0 / 122% 100%; --btn2: rgb(234 240 255 / 0.12); --focus: var(--sky); }
+/* Over night a breath of night along the top, under the words. It steadies them over a bright picture, and it tells a contrast checker that cannot see past a fixed bar (axe) that the ground there is not the paper of <main>. */
+.head[data-ground='night'] { background-image: linear-gradient(rgb(6 13 32 / 0.4), rgb(6 13 32 / 0)); }
+.head[data-ground='night'] + .bar { background: rgb(6 13 32 / 0.92); }
+.head[data-away], .head[data-away] + .bar, html.deep :is(.head, .bar) { transform: translateY(-101%); }
+html.deep :is(.head, .bar), html[data-cut='back'] :is(.head, .bar), html[data-cut] .nav a::after { transition: none; }
+html[data-cut='on'] .head, html[data-cut='on'] .head + .bar { transition: transform 0.4s var(--slide); }
+/* The menu opens: white at once. It closes: the words turn back as the edge of the sheet passes them. */
+html .head[data-menu=''] { transition: transform 0.12s, color 0s 0.03s; }
+html .head[data-menu='out'] { transition: transform 0.4s var(--slide), color 0s 0.125s; }
+/* Everything in the bar takes its color from the bar, with no fade of its own behind it. */
+.head__in :is(.head__logo, .burger, .nav a, .nav button) { transition: var(--press); }
+html:not(.js) .head { position: absolute; }
+.head__in { height: 100%; display: flex; align-items: center; gap: clamp(0.5rem, 1.3vw, 1.25rem); }
+.head__logo { display: block; flex: none; margin-right: auto; }
+.head__logo svg { height: 2.75rem; width: auto; display: block; }
+.nav { display: none; }
+.nav > ul { display: flex; gap: clamp(0.1rem, 0.5vw, 0.6rem); }
+.nav > ul > li { display: flex; align-items: center; }
+.nav > ul > li > :is(a, button) { position: relative; display: flex; align-items: center; min-height: 2.75rem; padding-inline: clamp(0.5rem, 0.8vw, 0.85rem); font-size: 1rem; font-weight: 600; white-space: nowrap; }
+.nav > ul > li > a::after { content: ''; position: absolute; inset: auto clamp(0.5rem, 0.8vw, 0.85rem) 0.25rem; height: 3px; border-radius: 2px; background: currentColor; transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.35s var(--slide); }
+.nav > ul > li > a[aria-current]::after { background: var(--here); transform: none; }
+.nav .nav__p > a { padding-right: 0.3rem; }
+.nav .nav__p > a::after { right: 0.3rem; }
+.nav .nav__p > button { padding-inline: 0.35rem 0.6rem; min-width: 1.9rem; }
+.nav__p > button svg { width: 0.7rem; transition: transform 0.32s var(--slide); }
+.nav__p > button[aria-expanded='true'] svg { transform: rotate(180deg); }
+/* Uncovered from the top as one solid sheet; the inset leaves room for its shadow. */
+.panel { --fg: var(--ink); --here: var(--heat) 0 0 / 122% 100%; --btn2: rgb(10 24 48 / 0.07); --btn2-on: rgb(10 24 48 / 0.14); --focus: var(--blue); position: absolute; top: calc(100% - 0.25rem); right: max(var(--gut), calc((100% - 96rem) / 2 + var(--gut))); width: min(62rem, 100% - 2 * var(--gut)); color: var(--ink); visibility: hidden; clip-path: inset(0 -4rem 100%); transition: clip-path 0.22s var(--slide), visibility 0s 0.22s; }
+.panel.is-open { visibility: visible; clip-path: inset(0 -4rem -5rem); transition: clip-path 0.42s var(--slide); }
+.panel__in { display: grid; grid-template-columns: 1fr 16.75rem; gap: 2rem; padding: 1.75rem 2rem 2rem; background: #fff; border-radius: 28px; box-shadow: 0 1px 2px rgb(10 24 48 / 0.06), 0 32px 64px -24px rgb(6 13 32 / 0.42); }
+.panel h2, .menu__sub h2, .foot h2 { font: 400 0.95rem/1.5 var(--font-sans); letter-spacing: 0; color: var(--graphite); }
+.panel h2 { margin: 0 0 0.5rem 0.6rem; }
+.panel__lines { display: grid; grid-template-columns: 1fr 1fr; gap: 0.15rem 0.75rem; }
+.panel li a { display: flex; align-items: center; gap: 0.95rem; min-height: 2.75rem; padding: 0.45rem 0.6rem; border-radius: 16px; font-weight: 600; line-height: 1.25; }
+.panel__pic { flex: none; display: grid; place-items: center; width: 4.5rem; height: 3.375rem; border-radius: 10px; overflow: clip; }
+.panel__pic.set img { mix-blend-mode: multiply; }
+.panel__pic svg { width: 2.2rem; color: var(--ink); }
+.panel__more .btn { margin: 1rem 0 0 0.6rem; }
+.cart-btn { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 0.5rem; font-weight: 600; visibility: hidden; opacity: 0; scale: 0.8; transition: scale 0.25s var(--slide), opacity 0.25s, visibility 0s 0.25s; }
+.cart-btn.is-full { visibility: visible; opacity: 1; scale: 1; transition-delay: 0s; }
+.cart-btn.is-full:active { scale: 0.97; }
+.cart-btn svg { width: 1.45rem; }
+.cart-btn b { font: 600 0.9rem/1.4rem var(--font-sans); min-width: 1.4rem; padding-inline: 0.3rem; text-align: center; border-radius: 0.7rem; background: var(--amber); color: var(--ink); font-variant-numeric: tabular-nums; }
+.burger { width: 2.9rem; height: 2.9rem; display: grid; place-content: center; gap: 7px; margin-right: -0.6rem; }
+.burger i { display: block; width: 1.6rem; height: 2px; background: currentColor; transition: transform 0.35s var(--slide); }
+.burger:is([aria-expanded='true'], .burger--shut) i:first-child { transform: translateY(4.5px) rotate(45deg); }
+.burger:is([aria-expanded='true'], .burger--shut) i:last-child { transform: translateY(-4.5px) rotate(-45deg); }
+/* Without JavaScript: two links, one to the sheet, which opens as its target, and one to the fixed bar (#shut), which closes it where the page stands. */
+.burger--open, .burger--shut { display: none; }
+html:not(.js):not(:has(#menu:target)) .burger--open, html:not(.js):has(#menu:target) .burger--shut { display: grid; }
+html:not(.js):has(#menu:target) { overflow: hidden; }
+html:not(.js):has(#menu:target) .head { position: fixed; --fg: #fff; --focus: var(--sky); }
+.head__quote { display: none; }
+@media (hover: hover) { .nav > ul > li > a:hover::after { transform: none; } .panel li a:hover { background-color: #eef2f8; } }
+/* The nav stands in the middle, so the place kept for the cart never looks like a hole. */
+@media (min-width: 72rem) { .head__logo { margin: 0; } .nav { display: block; margin-inline: auto; } .head__quote { display: inline-flex; } .burger, .menu { display: none; } }
+
+/* ---------------------------------------------------------------- phone menu and dock */
+.menu { --fg: #fff; --here: var(--heat) 100% 0 / 122% 100%; --focus: var(--sky); --btn2: rgb(234 240 255 / 0.12); --btn2-on: rgb(234 240 255 / 0.22); position: fixed; inset: 0; z-index: 55; background: var(--night); color: #fff; padding-top: var(--head); visibility: hidden; clip-path: inset(0 0 100%); transition: clip-path 0.28s var(--slide), visibility 0s 0.28s; }
+.menu:is(.is-open, html:not(.js) :target) { visibility: visible; clip-path: inset(0); transition: clip-path 0.42s var(--slide); }
+/* The links scroll below the header, never behind its words. */
+.menu > nav { height: 100%; padding: 0.75rem var(--gut) 0; overflow-y: auto; overscroll-behavior: contain; }
+.menu a { display: flex; align-items: center; min-height: 2.75rem; }
+/* The dock's two actions stand at the foot of the sheet, where the dock was, however far its list is scrolled. */
+.menu__act { position: sticky; bottom: 0; z-index: 1; display: grid; grid-template-columns: 1.7fr 1fr; gap: 0.5rem; margin: 2.5rem calc(var(--gut) * -1) 0; padding: 1.25rem var(--gut) calc(1rem + env(safe-area-inset-bottom)); background: linear-gradient(rgb(6 13 32 / 0), var(--night) 1.25rem); }
+.menu__act .btn { padding-inline: 1rem; }
+.menu__act svg:not(.arrow) { width: 1.1rem; }
+.menu__main a { position: relative; min-height: 3.25rem; padding-block: 0.3rem; font: 700 clamp(1.7rem, 8vw, 2.4rem)/1.1 var(--font-display); letter-spacing: -0.03em; }
+.menu__main a { width: fit-content; }
+.menu__main a[aria-current]::after { content: ''; position: absolute; inset: auto 0 0.15rem; height: 3px; border-radius: 2px; background: var(--here); }
+.menu__sub { margin-top: 1.75rem; }
+.menu__sub h2 { color: #a9b8da; }
+.menu__sub a { color: #dbe4fa; font-weight: 600; }
+.menu a:not(.btn):active { color: var(--amber); }
+.menu:is(.is-open, html:not(.js) :target) :is(.menu__main li, .menu__sub, .menu__act) { animation: rise 0.45s calc(0.05s + var(--i, 7) * 0.035s) var(--slide) backwards; }
+.menu__main li:nth-child(1) { --i: 0; } .menu__main li:nth-child(2) { --i: 1; } .menu__main li:nth-child(3) { --i: 2; } .menu__main li:nth-child(4) { --i: 3; } .menu__main li:nth-child(5) { --i: 4; } .menu__main li:nth-child(6) { --i: 5; } .menu__main li:nth-child(7) { --i: 6; }
+@keyframes rise { from { opacity: 0; translate: 0 24px; } }
+.dock { --focus: var(--sky); position: fixed; inset: auto 0.75rem calc(0.75rem + env(safe-area-inset-bottom)); z-index: 50; display: grid; grid-template-columns: 1.7fr 1fr; gap: 0.3rem; padding: 0.3rem; border-radius: 16px; background: var(--ink); box-shadow: 0 0 0 1px rgb(234 240 255 / 0.12), 0 12px 32px -8px rgb(6 13 32 / 0.5); transition: translate 0.35s var(--slide), opacity 0.25s; }
+.dock a { display: flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.1rem; font-weight: 600; color: #fff; border-radius: var(--r-s); }
+.dock a:first-child { background-color: var(--blue-deep); }
+.dock a:active { background-color: #24407e; }
+.dock svg:not(.arrow) { width: 1.1rem; }
+.dock[data-away] { translate: 0 140%; opacity: 0; visibility: hidden; transition: translate 0.35s var(--slide), opacity 0.25s, visibility 0s 0.35s; }
+/* A low window (a phone on its side, a page zoomed in): one row of 44px, and it waits while the header is there (Header.tsx). */
+@media (max-height: 31rem) { .dock { bottom: calc(0.5rem + env(safe-area-inset-bottom)); padding: 0.25rem; } .dock a { min-height: 2.75rem; } }
+@media (min-width: 48rem) { .dock { display: none; } }
+
+/* ---------------------------------------------------------------- closing band and footer: one block of night */
+.closing { padding-block: clamp(5rem, 10vw, 9rem) clamp(4rem, 7vw, 6.5rem); isolation: isolate; overflow: clip; }
+.closing h2 { font-size: clamp(2.8rem, 8vw, 8rem); font-weight: 740; letter-spacing: -0.04em; line-height: 0.95; }
+.closing__r { display: grid; gap: 1.75rem; margin-top: clamp(1.5rem, 2.6vw, 2.5rem); }
+@media (min-width: 64rem) { .closing__r { display: flex; justify-content: space-between; align-items: end; gap: 3rem; } .closing__r .btns { flex: none; } }
+/* It fades out before the bottom edge, where the footer begins: no seam. */
+.heat { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; -webkit-mask-image: linear-gradient(#000 calc(100% - 5.5rem), transparent); mask-image: linear-gradient(#000 calc(100% - 5.5rem), transparent); }
+.foot { --g: var(--night); --here: var(--heat) 100% 0 / 122% 100%; --fg: #fff; --tx: #c9d5f2; --lead: #dbe4fa; --dim: #a9b8da; --rule: #2a3a68; --acc: var(--sky); --btn2: rgb(234 240 255 / 0.12); --btn2-on: rgb(234 240 255 / 0.22); --focus: var(--sky); position: relative; background: var(--night); color: var(--tx); }
+.foot__top { display: grid; padding-block: 3.5rem 2.5rem; }
+.foot h2 { color: #fff; font-weight: 600; font-size: 1.0625rem; }
+.foot__who { margin-bottom: 2rem; }
+.foot__logo { display: inline-block; margin-bottom: 1.25rem; }
+.foot__logo svg { height: 5.5rem; width: auto; }
+.foot address { font-style: normal; display: grid; gap: 0.1rem; justify-items: start; }
+.foot li a, .foot address a { display: inline-block; padding: 0.24rem 0; }
+.foot__g { border-top: 1px solid var(--rule); }
+.foot__g summary { display: flex; justify-content: space-between; align-items: center; min-height: 3.4rem; list-style: none; cursor: pointer; }
+.foot__g summary::-webkit-details-marker { display: none; }
+.foot__g summary svg { width: 0.85rem; color: #fff; transition: transform 0.32s var(--slide); }
+.foot__g[open] summary svg { transform: rotate(180deg); }
+.foot__g ul { padding-bottom: 1rem; }
+.foot__g[open] ul { animation: rise 0.4s var(--slide); }
+.foot__news { border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+.foot__news h2 { margin-bottom: 0.75rem; }
+.social { display: flex; gap: 0.5rem; margin-top: 1.25rem; }
+.social a, .foot .social a { width: 2.75rem; height: 2.75rem; display: grid; place-content: center; padding: 0; border-radius: var(--r-s); background-color: var(--btn2); color: var(--fg); }
+.social svg { width: 1.15rem; height: 1.15rem; }
+.foot__end { border-top: 1px solid var(--rule); padding-block: 1.25rem 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; font-size: 0.95rem; color: var(--dim); }
+.foot__end ul { display: flex; gap: 1.5rem; }
+@media (hover: hover) { .foot li a:hover, .foot address a:hover { color: #fff; text-decoration: underline; text-underline-offset: 0.25em; } .social a:hover, .foot .social a:hover { background-color: var(--btn2-on); } }
+/* From 48rem the groups are plain lists: the browser's own folding is switched off, without a script. */
+@media (min-width: 48rem) {
+  .foot__top { grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 2.75rem 2.5rem; padding-block: clamp(3.5rem, 5vw, 5rem) 3rem; }
+  .foot__who { grid-column: 1 / 3; margin: 0; } .foot__news { grid-column: 3; grid-row: 1; padding: 0; width: 18rem; }
+  .foot__g, .foot__news { border: 0; } .foot__g ul { padding: 0; } .foot__g summary { min-height: 0; margin-bottom: 0.6rem; } .foot__g[open] ul { animation: none; }
+  @supports selector(::details-content) { .foot__g::details-content { content-visibility: visible; } .foot__g summary { pointer-events: none; } .foot__g summary svg { display: none; } }
+}
+@media (min-width: 84rem) { .foot__top { grid-template-columns: 16.25rem auto auto max-content 18rem; gap: 2rem; } .foot__who, .foot__news { grid-column: auto; grid-row: auto; } .foot__news h2 { margin-bottom: 0.6rem; } }
+
+/* ---------------------------------------------------------------- forms */
+/* Every field keeps the line for its error under it (.field), so the rows only add the breath after that line. */
+.form { display: grid; gap: 0.75rem 1.25rem; position: relative; }
+.form__row { display: grid; gap: 0.75rem 1.25rem; min-width: 0; }
+.form > p:first-child { margin-bottom: 0.6rem; }
+@media (min-width: 40rem) { .form__row--2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.field { display: grid; grid-template-rows: auto auto minmax(1.25rem, auto); gap: 0.35rem; position: relative; align-content: start; min-width: 0; }
+.field label, .field legend { font-weight: 600; color: var(--fg); font-size: 1rem; line-height: 1.5; }
+.field label span { font-weight: 400; color: var(--dim); }
+.field__box { --edge: #7c8ba6; position: relative; display: block; border-radius: var(--r-s); background: #f1f4f9; box-shadow: inset 0 0 0 1px var(--edge); overflow: clip; transition: box-shadow 0.16s, background-color 0.16s; }
+.field__box > * { display: block; width: 100%; min-height: 3.25rem; padding: 0.7rem 1rem; font: 400 1.0625rem/1.4 var(--font-sans); color: var(--ink); background: transparent; border: 0; border-radius: var(--r-s); }
+.field__box > :focus { outline: 0; }
+.field select { appearance: none; padding-right: 2.75rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%230a1830' stroke-width='1.8'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") right 1.1rem center / 0.75rem no-repeat; }
+.field select option { color: var(--ink); background: #fff; }
+.field textarea { min-height: 7.5rem; resize: vertical; }
+/* Focus: a blue edge, and the heat line runs in along the bottom. */
+.field__box::after { content: ''; position: absolute; inset: auto 0 0; height: 3px; min-height: 0; padding: 0; background: var(--here); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.32s var(--slide); pointer-events: none; }
+.field__box:focus-within { background: #fff; box-shadow: inset 0 0 0 2px var(--blue-deep); }
+.field__box:focus-within::after { transform: none; }
+.field__box:has([aria-invalid='true']) { --edge: var(--alert); box-shadow: inset 0 0 0 2px var(--alert); }
+/* The message takes the line kept for it, close under its field, so it moves nothing. A message that needs a second line on a narrow screen makes room for it rather than run into what follows. */
+.field__err { margin-top: -0.1rem; color: var(--alert); font-size: 0.9rem; line-height: 1.35; font-weight: 600; animation: err 0.25s var(--slide); }
+@keyframes err { from { opacity: 0; translate: 0 -4px; } }
+.foot .field__box { --edge: #6d7fb5; background: rgb(234 240 255 / 0.08); }
+.foot .field__box > * { color: #fff; }
+.foot .check input:not(:checked) { --edge: #6d7fb5; background-color: rgb(234 240 255 / 0.08); }
+.foot .check input[aria-invalid='true'] { box-shadow: inset 0 0 0 2px #ff8f86; }
+.foot .field__box:focus-within { background: rgb(234 240 255 / 0.14); box-shadow: inset 0 0 0 2px var(--sky); }
+.foot .field__err { color: #ffb4ae; }
+.foot .field__box:has([aria-invalid='true']) { box-shadow: inset 0 0 0 2px #ff8f86; }
+.check { grid-template-columns: 1.5rem 1fr; grid-template-rows: auto minmax(1.25rem, auto); gap: 0.35rem 0.75rem; align-items: start; }
+.check input { --edge: #7c8ba6; appearance: none; display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 7px; background-color: #f1f4f9; box-shadow: inset 0 0 0 1px var(--edge); cursor: pointer; transition: background-color 0.16s, box-shadow 0.16s; }
+.check input:focus-visible { border-radius: 7px; }
+.check input::before { content: ''; width: 0.95rem; height: 0.95rem; background: #fff; clip-path: polygon(13% 45%, 2% 57%, 38% 92%, 98% 21%, 86% 10%, 37% 68%); scale: 0; transition: scale 0.25s var(--slide); }
+.check input[aria-invalid='true'] { box-shadow: inset 0 0 0 2px var(--alert); }
+.check input:checked { background-color: var(--blue-deep); box-shadow: inset 0 0 0 1px var(--blue-deep); }
+.check input:checked::before { scale: 1; }
+@media (forced-colors: active) { .check input { appearance: auto; } .check input::before { content: none; } }
+.check label { font-weight: 400; color: var(--tx); cursor: pointer; }
+@media (pointer: coarse) { .check label { min-height: 2.75rem; } }
+.check .field__err { grid-column: 1 / -1; }
+.form--news .check label { font-size: 0.95rem; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form__send { display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem 1.25rem; }
+.form__send .btn--primary { min-width: 9.5rem; }
+.form__count { color: var(--alert); font-weight: 600; }
+.form__note { font-size: 0.95rem; color: var(--dim); }
+.form__fail { margin-top: 0.25rem; padding: 0.9rem 1.2rem; border-radius: var(--r-s); background: #fdeeed; color: #7d1e1b; font-weight: 600; }
+.form__fail a { text-decoration: underline; }
+/* Sent: the form fades where it stands and keeps its room. The message comes in at the middle of a card that fits on the screen; in a taller one at its foot,
+   where the button was, and the page glides on to it (Swap in Forms.tsx). Wherever the card is on the screen afterwards, the message stays in sight within it. */
+.swap { display: grid; }
+.swap > * { grid-area: 1 / 1; min-width: 0; }
+.swap__form { transition: opacity 0.2s, visibility 0s 0.2s; }
+.is-done > .swap__form { opacity: 0; visibility: hidden; }
+.form__done { display: grid; gap: 0.6rem; align-content: start; justify-items: start; align-self: start; max-width: 34rem; animation: rise 0.5s 0.16s var(--slide) backwards; }
+.swap > .form__done { position: sticky; top: calc(var(--head) + 1.5rem); bottom: 1.5rem; align-self: end; }
+.swap[data-at='mid'] > .form__done { align-self: center; }
+.tick { width: 3.25rem; height: 3.25rem; margin-bottom: 0.4rem; padding: 0.4rem; border-radius: 50%; background: var(--ok); color: #fff; }
+.tick path { stroke-dasharray: 1; animation: tick 0.45s 0.4s var(--slide) backwards; }
+@keyframes tick { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.qty { display: inline-grid; grid-template-columns: 2.9rem 2.6rem 2.9rem; height: 3.375rem; border-radius: var(--r-s); background: var(--btn2); color: var(--fg); overflow: clip; }
+.qty button { font: 600 1.3rem/1 var(--font-sans); }
+.qty button:active { background-color: var(--btn2-on); }
+.qty button[disabled] { opacity: 0.4; cursor: default; }
+.qty input { text-align: center; font: 600 1.0625rem var(--font-sans); font-variant-numeric: tabular-nums; min-width: 0; width: 100%; background: transparent; appearance: textfield; -moz-appearance: textfield; }
+.qty :focus-visible { outline-offset: -3px; border-radius: var(--r-s); }
+.qty input::-webkit-inner-spin-button { display: none; }
+@media (hover: hover) { .qty button:not([disabled]):hover { background-color: var(--btn2); } }
+
+/* ---------------------------------------------------------------- motion */
+[data-low] { opacity: 0; }
+/* Loading takes longer than 200 ms: a line of heat along the top. */
+.load { position: fixed; inset: 0 0 auto; z-index: 190; height: 3px; background: var(--heat); transform-origin: 0 50%; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition-duration: 0s !important; transition-delay: 0s !important; scroll-behavior: auto !important; } }
+/* Paper: black words on white, the pictures, the figures, the prices and the phone number. Nothing to press, nothing fixed (it would repeat on every sheet),
+   no grounds (a printer leaves them out, and white words with them). The home film lies flat for it (App.tsx takes html.stage away while printing). */
+@media print {
+  :root { --head: 0px; }
+  /* End states only: paper takes no frame from half-way through a change. */
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .skip, .bar, .dock, .menu, .closing, .foot, .load, .head :is(.nav, .cart-btn, .head__quote, .burger), .btn:not([href^='tel:']), .qty, .sheet:has(> .swap), .swap { display: none !important; }
+  /* What lives on a screen only: canvases, and the viewfinders with their heat (the home film's, a product photo's, the phone it sends to), which come and go with the motion. */
+  canvas[aria-hidden='true'], [aria-hidden='true']:is(.film__finder, .sweep, .finder, .handsets) { display: none !important; }
+  .head { position: static !important; height: auto; padding-block: 0.25in 0.15in; transform: none !important; background: none !important; }
+  :is(.head, .night, .set, .set-dark, .on-blueprint, .sheet, .tile, .pub-card) { --fg: #000 !important; --tx: #222 !important; --lead: #222 !important; --dim: #444 !important; --acc: #000 !important; --rule: #999 !important; color: #222 !important; }
+  main :is(h1, h2, h3, h4, p, li, dt, dd, td, th, a, b, strong, small, figcaption, label, span:not(svg *)) { color: #000 !important; }
+  .btn { min-height: 0; padding: 0; background: none !important; color: #000 !important; }
+  .tile__art { position: static; z-index: auto; }
+  [data-low] { opacity: 1; }
+  :is(h1, h2, h3) { break-after: avoid; }
+  :is(img, svg, figure, picture, .plate, .tile, .pub-card, tr) { break-inside: avoid; }
+}

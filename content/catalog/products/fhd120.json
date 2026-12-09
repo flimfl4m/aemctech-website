@@ -1,0 +1,134 @@
+{
+  "slug": "fhd120",
+  "category": "oled-displays",
+  "name": "FHD120",
+  "sku": "FHD120",
+  "highlights": [
+    "1920 × 1080",
+    "1.2″",
+    "60 Hz",
+    "Dual LVDS",
+    "Up to 16000 cd/m²"
+  ],
+  "specs": [
+    {
+      "title": "Key figures",
+      "rows": [
+        {
+          "label": "Resolution",
+          "value": "1920 × 1080 (color), 3840 × 2160 (green)",
+          "key": "resolution"
+        },
+        {
+          "label": "Display area",
+          "value": "26.77 mm × 15.18 mm (1.2″ diagonal)",
+          "key": "display_size"
+        },
+        {
+          "label": "Subpixel size",
+          "value": "13.8 µm × 13.8 µm (color), 6.9 µm × 6.9 µm (green)",
+          "key": "pixel_size"
+        },
+        {
+          "label": "Pixel arrangement",
+          "value": "RGBW (color), RGB square (green)",
+          "key": "pixel_arrangement"
+        },
+        {
+          "label": "Interface",
+          "value": "Dual LVDS",
+          "key": "interface"
+        },
+        {
+          "label": "Structure size",
+          "value": "31.6 mm × 25.8 mm × 4.3 mm",
+          "key": "dimensions"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [
+    {
+      "title": "Product characteristics",
+      "head": [
+        "Type",
+        "Green",
+        "Color"
+      ],
+      "rows": [
+        [
+          "Resolution",
+          "3840 × 2160",
+          "1920 × 1080"
+        ],
+        [
+          "Reserved pixels",
+          "3880 × 2200",
+          "1940 × 1100"
+        ],
+        [
+          "Subpixel size",
+          "6.9 µm × 6.9 µm",
+          "13.8 µm × 13.8 µm"
+        ],
+        [
+          "Pixel arrangement",
+          "RGB square",
+          "RGBW"
+        ],
+        [
+          "Typical refresh rate",
+          "60 Hz",
+          "60 Hz"
+        ],
+        [
+          "Maximum brightness",
+          "16000 cd/m²",
+          "5000 cd/m²"
+        ],
+        [
+          "Voltage",
+          "1.8 V, 3.3 V, 5 V",
+          "1.8 V, 3.3 V, 5 V"
+        ]
+      ]
+    }
+  ],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_42bf721536696dcef1197deef1e893f4.png",
+      "alt": "FHD120 OLED microdisplay in color, front view"
+    },
+    {
+      "file": "2024_06_1f5b18bf50841df6f6a7027a7346d420.png",
+      "alt": "FHD120 OLED microdisplay in color, three-quarter view"
+    },
+    {
+      "file": "2024_06_84b5d5aa6ffe9a3f2b711b1130dfd86f.png",
+      "alt": "FHD120 OLED microdisplay in green, front view"
+    },
+    {
+      "file": "2024_06_71935d80aaf1e2fc2e72380cc5ebdfba.png",
+      "alt": "FHD120 OLED microdisplay, rear view with its two connectors"
+    },
+    {
+      "file": "2024_06_62afc6d393279e0a06d6c80305cb655d.png",
+      "alt": "FHD120 OLED microdisplay, rear three-quarter view"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "sxga096",
+    "hd036",
+    "sxga060",
+    "xga061"
+  ],
+  "summary": "A 1.2″ OLED microdisplay: 1920 × 1080 in color, 3840 × 2160 in green, for AR/VR head-mounted and near-eye displays.",
+  "description_md": "A high-brightness, high-color-gamut, high-resolution display: a new generation product tailored by GZOT for the AR/VR market. It can be widely used in AR/VR head-mounted products and other near-eye display devices.\n\n## Product features\n\n- High brightness, high contrast, high color gamut\n- Dual LVDS interface, compatible with the VESA/JEIDA standard video format\n- Supports the I2C universal serial protocol: image movement, mirror display and brightness/contrast adjustment are configured online\n- Built-in temperature sensor for automatic temperature-brightness-Gamma calibration, to maintain a consistent display across the full temperature range\n- Built-in PWM dimming, for consistent color temperature and Gamma across the full brightness range",
+  "sort_order": 70
+}

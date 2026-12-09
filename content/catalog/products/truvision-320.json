@@ -1,0 +1,111 @@
+{
+  "slug": "truvision-320",
+  "category": "thermal-cores",
+  "name": "TruVision 320",
+  "sku": "",
+  "highlights": [
+    "320 × 240",
+    "12 µm",
+    "LWIR 8 – 14 µm",
+    "Built-in shutter",
+    "12.5 g",
+    "21 × 21 × 19 mm"
+  ],
+  "specs": [
+    {
+      "title": "Imaging",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "320 × 240",
+          "key": "detector"
+        },
+        {
+          "label": "Pixel pitch",
+          "value": "12 µm",
+          "key": "pixel_pitch"
+        },
+        {
+          "label": "Spectral range",
+          "value": "LWIR 8 µm – 14 µm",
+          "key": "spectral_range"
+        },
+        {
+          "label": "Non-uniformity correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Frame rate",
+          "value": "Up to 60 Hz"
+        },
+        {
+          "label": "Digital zoom",
+          "value": "1× – 4× continuous"
+        },
+        {
+          "label": "Image orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Full overlay on every frame"
+        }
+      ]
+    },
+    {
+      "title": "Integration",
+      "rows": [
+        {
+          "label": "Interfaces",
+          "value": "CMOS, USB 2.0, LVDS",
+          "key": "interface"
+        },
+        {
+          "label": "Control",
+          "value": "UART, USB 2.0, I2C, SDIO"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Size",
+          "value": "21 × 21 × 19 mm",
+          "key": "dimensions"
+        },
+        {
+          "label": "Weight",
+          "value": "12.5 g",
+          "key": "weight"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_08_640-320-thermal-core-800x800-contrast1-1.webp",
+      "alt": "TruVision 320 thermal core, front three-quarter view"
+    },
+    {
+      "file": "2024_08_truevision-core-1280.webp",
+      "alt": "The small TruVision core beside a TruVision 1280 and a 1-euro coin for scale"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-320-9-kit",
+    "truvision-320-19-kit",
+    "truvision-640",
+    "320-mini"
+  ],
+  "summary": "A compact 320 × 240, 12 µm thermal core to integrate into your own imaging system, with Wi-Fi and USB video streaming options.",
+  "description_md": "The Erglon TruVision 320 is a high-performance thermal core that can be integrated into your own imaging system. It has a 12 µm pixel pitch, a spectral range of LWIR 8 µm – 14 µm, an array format of 320 × 240, and adjustable image orientation, so you can customize your setup to your specific needs.\n\nA built-in shutter with FFC, non-uniformity correction and full symbol overlay on every frame keep the information you need at your fingertips.\n\n## Options\n\n- Wi-Fi and USB video streaming\n- Battery charging\n- Graphic shot counter and graphic compass\n\n## Applications\n\nCustom imaging systems and upgrades of existing ones, from night-time wildlife observation to search and rescue missions.\n\n## Core features\n\n- **Compact:** low weight (only 12.5 grams) and small dimensions (21 × 21 × 19 mm)\n- **8 display palette styles**\n- **Long detection range:** human detection up to 3900 m when equipped with a 75 mm lens\n- **Built-in PiP** (picture in picture) mode\n- **Energy saving**\n- **Wi-Fi streaming**\n- **Quick start-up:** below 3 seconds",
+  "sort_order": 50
+}

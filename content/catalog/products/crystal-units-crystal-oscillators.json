@@ -1,0 +1,28 @@
+{
+  "slug": "crystal-units-crystal-oscillators",
+  "category": "components",
+  "name": "Crystal units, crystal oscillators",
+  "sku": "crystal",
+  "highlights": [],
+  "specs": [],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_3.png",
+      "alt": "Crystal units and crystal oscillators in several packages"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "automotive-components",
+    "leds-for-lighting"
+  ],
+  "summary": "Crystal units and crystal oscillators. Request a quote for your application.",
+  "description_md": "",
+  "sort_order": 30
+}

@@ -1,0 +1,63 @@
+{
+  "name": "aemctech-web",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-www.mjs",
+    "build:client": "vite build",
+    "build:ssr": "vite build --ssr src/entry-server.tsx --outDir .ssr",
+    "build": "npm run build:client && npm run build:ssr && node scripts/prerender.mjs && node scripts/postbuild.mjs",
+    "preview": "npm run build && node scripts/harness/serve.mjs",
+    "preview:php": "npm run build && php -S 127.0.0.1:${PORT:-8080} -t dist scripts/dev-router.php",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "db:up": "docker compose up -d",
+    "db:reset": "node scripts/db-reset.mjs",
+    "seed": "node scripts/gen-seed.mjs",
+    "og": "node scripts/og.mjs",
+    "render:core": "node scripts/render-core.mjs",
+    "screens": "node scripts/screens.mjs",
+    "admin-guide": "node scripts/admin-guide.mjs",
+    "check:php": "node scripts/check-php.mjs",
+    "check:htaccess": "node scripts/check-htaccess.mjs",
+    "check:api": "node tests/api/run.mjs",
+    "check:facts": "node scripts/check-facts.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "check": "npm run typecheck && npm run lint && npm run check:contrast && npm run test && npm run preview && npm run check:php && npm run check:facts && npm run check:links && npm run check:htaccess && npm run check:api && npm run test:e2e"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "lighthouse": "^13.7.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}

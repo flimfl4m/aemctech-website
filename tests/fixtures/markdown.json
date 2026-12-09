@@ -1,0 +1,16 @@
+[
+  { "profile": "product", "md": "One line\nstill one paragraph.\n\nSecond.", "html": "<p>One line still one paragraph.</p>\n<p>Second.</p>" },
+  { "profile": "product", "md": "## Features\n- 12 µm\n- **Bold** item", "html": "<h3>Features</h3>\n<ul><li>12 µm</li><li><strong>Bold</strong> item</li></ul>" },
+  { "profile": "product", "md": "### Not a heading here\n1. nor a list", "html": "<p>### Not a heading here 1. nor a list</p>" },
+  { "profile": "product", "md": "<script>alert(1)</script> & \"quotes\" 'too'", "html": "<p>&lt;script&gt;alert(1)&lt;/script&gt; &amp; &quot;quotes&quot; &#39;too&#39;</p>" },
+  { "profile": "product", "md": "[site](https://example.com/?a=1&b=2) [mail](mailto:a@example.com) [call](tel:+16022844777) [here](/products/)", "html": "<p><a href=\"https://example.com/?a=1&amp;b=2\" rel=\"noopener\">site</a> <a href=\"mailto:a@example.com\">mail</a> <a href=\"tel:+16022844777\">call</a> <a href=\"/products/\">here</a></p>" },
+  { "profile": "product", "md": "[bad](javascript:alert) [plain](http://example.com) [sly](//example.com)", "html": "<p>[bad](javascript:alert) [plain](http://example.com) [sly](//example.com)</p>" },
+  { "profile": "product", "md": "[**bold** text](/x/)", "html": "<p><a href=\"/x/\"><strong>bold</strong> text</a></p>" },
+  { "profile": "product", "md": "﻿A\r\n\r\nB\u0001C", "html": "<p>A</p>\n<p>BC</p>" },
+  { "profile": "product", "md": "", "html": "" },
+  { "profile": "news", "md": "## Two\n### Three\n1. one\n2. two\n\n> quoted\n> text", "html": "<h2>Two</h2>\n<h3>Three</h3>\n<ol><li>one</li><li>two</li></ol>\n<blockquote><p>quoted text</p></blockquote>" },
+  { "profile": "news", "md": "| A | B |\n|---|---|\n| 1 | **2** |", "html": "<div class=\"pub-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Table\"><table><thead><tr><th scope=\"col\">A</th><th scope=\"col\">B</th></tr></thead><tbody><tr><td>1</td><td><strong>2</strong></td></tr></tbody></table></div>" },
+  { "profile": "news", "md": "```\n<b>  code\n```", "html": "<pre tabindex=\"0\"><code>&lt;b&gt;  code</code></pre>" },
+  { "profile": "news", "md": "![A core](/assets/catalog/x/a.webp){800×600}", "html": "<figure class=\"pub-figure\"><img src=\"/assets/catalog/x/a.webp\" alt=\"A core\" width=\"800\" height=\"600\" loading=\"lazy\" decoding=\"async\"></figure>" },
+  { "profile": "news", "md": "![x](https://example.com/a.png){8×6}", "html": "<p>!<a href=\"https://example.com/a.png\" rel=\"noopener\">x</a>{8×6}</p>" }
+]

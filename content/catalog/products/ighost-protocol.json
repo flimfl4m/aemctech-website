@@ -1,0 +1,79 @@
+{
+  "slug": "ighost-protocol",
+  "category": "components",
+  "name": "iGhost Protocol",
+  "sku": "1120-1",
+  "highlights": [
+    "Access point",
+    "Client",
+    "4× USB",
+    "5 VDC"
+  ],
+  "specs": [
+    {
+      "title": "Functions",
+      "rows": [
+        {
+          "label": "Function 1",
+          "value": "Access point"
+        },
+        {
+          "label": "Function 2",
+          "value": "Client"
+        }
+      ]
+    },
+    {
+      "title": "Additional information",
+      "rows": [
+        {
+          "label": "Control channels",
+          "value": "4× USB"
+        },
+        {
+          "label": "Peripheral channels",
+          "value": "SDIO"
+        },
+        {
+          "label": "Video channels",
+          "value": "Microphone"
+        },
+        {
+          "label": "Input voltage",
+          "value": "5 VDC",
+          "key": "power"
+        },
+        {
+          "label": "Dimensions",
+          "value": "20 × 60 × 20 cm",
+          "key": "dimensions"
+        },
+        {
+          "label": "Weight",
+          "value": "1 kg",
+          "key": "weight"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "0 °C to +55 °C"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "−10 °C to +85 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": 69900,
+  "sale_price_cents": 59900,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [],
+  "documents": [],
+  "related": [],
+  "summary": "The ultimate privacy vault, by irARM. Works as an access point or as a client.",
+  "description_md": "## The ultimate privacy vault\n\n**Are you concerned that your IP is a target?**\n\n**Are you afraid that the Agency is spying on you?**\n\n**Do you want to become invisible?**",
+  "sort_order": 50
+}

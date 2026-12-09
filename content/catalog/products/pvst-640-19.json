@@ -1,0 +1,145 @@
+{
+  "slug": "pvst-640-19",
+  "category": "thermal-scopes",
+  "name": "PVST 640-19",
+  "sku": "",
+  "highlights": [
+    "640 × 480",
+    "12 µm",
+    "23.2° × 17.4°",
+    "20 mm eye relief",
+    "1.5 h of video",
+    "235 g"
+  ],
+  "specs": [
+    {
+      "title": "Optics and imaging",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "640 × 480, 12 µm",
+          "key": "detector"
+        },
+        {
+          "label": "Field of view",
+          "value": "23.2° (H) × 17.4° (V)"
+        },
+        {
+          "label": "Eye relief",
+          "value": "20 mm",
+          "key": "eye_relief"
+        },
+        {
+          "label": "Memory",
+          "value": "1.5 hours of video"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Size",
+          "value": "114 × 63 × 70 mm (4.5 × 2.5 × 2.75 in)",
+          "key": "dimensions"
+        },
+        {
+          "label": "Weight",
+          "value": "235 grams",
+          "key": "weight"
+        },
+        {
+          "label": "Batteries",
+          "value": "2× CR123A",
+          "key": "power"
+        }
+      ]
+    },
+    {
+      "title": "In the box",
+      "rows": [
+        {
+          "label": "Package",
+          "value": "Monocular, 2× CR123A batteries, cloth, case"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": 249900,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": "23.2",
+  "fov_v": "17.4",
+  "images": [
+    {
+      "file": "2023_03_mini-640-thermal-scope-frontview.webp",
+      "alt": "irARM PVST 640-19, front view"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-backview.webp",
+      "alt": "irARM PVST 640-19, back view"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-sideview-left.webp",
+      "alt": "irARM PVST 640-19, seen from above, controls to the left"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-sideview-left.webp",
+      "alt": "irARM PVST 640-19 on its mount, left side"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-sideview-right.webp",
+      "alt": "irARM PVST 640-19 on its mount, front side"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-sideview-back.webp",
+      "alt": "irARM PVST 640-19 on its mount, back side"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-frontview-top.webp",
+      "alt": "irARM PVST 640-19 on its mount, seen from above"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount.webp",
+      "alt": "irARM PVST 640-19 on a helmet mount"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount-front.webp",
+      "alt": "irARM PVST 640-19 on a helmet mount, front view"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount-sideView-1.webp",
+      "alt": "irARM PVST 640-19 on a helmet mount, side view"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount-top.webp",
+      "alt": "irARM PVST 640-19 on a helmet mount, seen from above"
+    },
+    {
+      "file": "2023_03_irARM-640-Mini-mounted-on-a-helmet.webp",
+      "alt": "irARM Mini mounted on a helmet"
+    },
+    {
+      "file": "2023_03_irARM-640-Mini-on-a-womans-helmet.webp",
+      "alt": "irARM Mini worn on a helmet in the forest"
+    },
+    {
+      "file": "2023_03_irARM-640-Mini-on-a-womans-head.webp",
+      "alt": "irARM Mini worn on a helmet, seen from the side"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "pvst-640-25",
+    "640-mini",
+    "pvst-320-19"
+  ],
+  "summary": "A thermal monocular with a 640 × 480, 12 µm detector, 20 mm eye relief and up to 1.5 hours of video recording. 235 grams, two-year warranty.",
+  "description_md": "The irARM PVST 640-19 is a high-performance thermal monocular engineered for precise LWIR imaging in a compact, ergonomic design. Its 640 × 480 detector with a 12 µm pixel pitch delivers sharp, detailed thermal imagery across a 23.2° × 17.4° field of view. With 20 mm eye relief, it is comfortable to use for extended periods.\n\nIt can capture up to 1.5 hours of video, providing dependable documentation of field operations. The housing measures 114 × 63 × 70 mm and weighs 235 grams: a balance of portability, stability and comfort in both stationary and mobile use.\n\n## Applications\n\nProfessional surveillance, security patrols and tactical operations, wildlife observation, search and rescue, and industrial inspection.\n\n## In the package\n\nThe monocular, two CR123A batteries, a protective cloth and a durable carrying case: everything needed for immediate deployment. Backed by a two-year warranty.",
+  "sort_order": 40
+}

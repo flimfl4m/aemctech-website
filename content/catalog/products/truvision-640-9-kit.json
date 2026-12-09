@@ -1,0 +1,145 @@
+{
+  "slug": "truvision-640-9-kit",
+  "category": "thermal-cores",
+  "name": "TruVision 640-9 Kit",
+  "sku": "",
+  "highlights": [
+    "640 × 320",
+    "12 µm",
+    "9 mm lens",
+    "48.90° × 36.67°",
+    "1× – 8× zoom",
+    "23 g"
+  ],
+  "specs": [
+    {
+      "title": "Imaging",
+      "rows": [
+        {
+          "label": "Array format",
+          "value": "640 × 320",
+          "key": "detector"
+        },
+        {
+          "label": "Pixel pitch",
+          "value": "12 µm",
+          "key": "pixel_pitch"
+        },
+        {
+          "label": "Spectral range",
+          "value": "LWIR 8 µm – 14 µm",
+          "key": "spectral_range"
+        },
+        {
+          "label": "Objective lens",
+          "value": "9 mm",
+          "key": "lens"
+        },
+        {
+          "label": "Field of view",
+          "value": "48.90° (H) × 36.67° (V)"
+        },
+        {
+          "label": "Digital zoom",
+          "value": "1× – 8×"
+        },
+        {
+          "label": "Frame rate",
+          "value": "Up to 60 Hz"
+        },
+        {
+          "label": "Image orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Non-uniformity correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Full overlay with every frame"
+        }
+      ]
+    },
+    {
+      "title": "Integration",
+      "rows": [
+        {
+          "label": "Video output",
+          "value": "Analog or CMOS",
+          "key": "interface"
+        },
+        {
+          "label": "Control channels",
+          "value": "UART, USB"
+        },
+        {
+          "label": "Peripheral channels",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Input voltage",
+          "value": "3.3 VDC"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Size",
+          "value": "21 × 21 × 29 mm",
+          "key": "dimensions"
+        },
+        {
+          "label": "Weight",
+          "value": "23 g",
+          "key": "weight"
+        }
+      ]
+    },
+    {
+      "title": "Environment",
+      "rows": [
+        {
+          "label": "Operating temperature",
+          "value": "−40 °C to +85 °C"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "−50 °C to +105 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": "48.90",
+  "fov_v": "36.67",
+  "images": [
+    {
+      "file": "2024_08_ThruVision-9mm-Kit-side-view-smaller.webp",
+      "alt": "TruVision 640-9 Kit, side view with the 9 mm lens"
+    },
+    {
+      "file": "2024_08_ThruVision-9mm-Kit-front-view-smaller.webp",
+      "alt": "TruVision 640-9 Kit, front view into the 9 mm lens"
+    },
+    {
+      "file": "2024_08_ThruVision-9mm-Kit-top-view-smaller.webp",
+      "alt": "TruVision 640-9 Kit, seen from above"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-640-19-kit",
+    "truvision-640-50-kit",
+    "truvision-640",
+    "truvision-320-9-kit"
+  ],
+  "summary": "A 640 thermal core with a 9 mm objective lens, 12 µm pixel pitch and a frame rate of up to 60 Hz, weighing 23 g.",
+  "description_md": "The Erglon TruVision 640-9 Kit is a compact thermal core with a 9 mm objective lens, made for a wide range of imaging applications. It measures 21 × 21 × 29 mm and weighs 23 grams.\n\nWith a 640 × 320 pixel array format, a 12 µm pixel pitch and the LWIR spectral range (8 µm – 14 µm), it delivers clear and precise thermal images. The lens gives a field of view (FoV) of 48.90° (H) × 36.67° (V). The adjustable image orientation and a 1× to 8× digital zoom help you focus on the details that matter most.\n\nA built-in shutter with FFC (Flat Field Correction) and non-uniformity correction keep images consistently sharp. Each frame includes a full overlay, with essential information for situational awareness.\n\nFor control and connectivity, the kit offers UART and USB for control, I2C and SDIO for peripheral devices, and analog or CMOS for video output, whether you integrate it into an existing system or use it as a standalone device.",
+  "sort_order": 100
+}

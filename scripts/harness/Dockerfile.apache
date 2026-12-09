@@ -1,0 +1,12 @@
+# Local only: what a shared host looks like, for `npm run check:htaccess`. Mail goes nowhere.
+FROM php:8.1-apache
+RUN apt-get update && apt-get install -y --no-install-recommends socat libjpeg62-turbo-dev libpng-dev libwebp-dev \
+ && docker-php-ext-configure gd --with-jpeg --with-webp \
+ && docker-php-ext-install -j8 pdo_mysql gd exif \
+ && a2enmod rewrite headers && rm -rf /var/lib/apt/lists/*
+COPY entrypoint.sh /usr/local/bin/aemc-entry.sh
+RUN chmod +x /usr/local/bin/aemc-entry.sh \
+ && echo 'sendmail_path=/bin/true' > /usr/local/etc/php/conf.d/aemc.ini \
+ && printf '<Directory /var/www/html>\n  AllowOverride All\n</Directory>\nServerName localhost\n' > /etc/apache2/conf-enabled/aemc.conf
+ENTRYPOINT ["aemc-entry.sh"]
+CMD ["apache2-foreground"]

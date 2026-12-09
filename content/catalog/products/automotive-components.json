@@ -1,0 +1,28 @@
+{
+  "slug": "automotive-components",
+  "category": "components",
+  "name": "Automotive components",
+  "sku": "automotive",
+  "highlights": [],
+  "specs": [],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_2.png",
+      "alt": "Machined metal automotive components"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "crystal-units-crystal-oscillators",
+    "leds-for-lighting"
+  ],
+  "summary": "Automotive components. Request a quote for your application.",
+  "description_md": "",
+  "sort_order": 40
+}

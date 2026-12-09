@@ -1,0 +1,94 @@
+{
+  "categories": [
+    {
+      "slug": "thermal-cores",
+      "name": "Thermal Cores & Components",
+      "schematic": "thermal-core",
+      "note_path": null,
+      "intro_md": "Cutting-edge thermal cores designed to bring unmatched clarity and versatility to your imaging systems. Engineered to meet the highest standards of performance, they deliver precision in a compact, adaptable package that suits a wide range of applications.",
+      "more_md": "",
+      "sort_order": 10,
+      "is_visible": true
+    },
+    {
+      "slug": "thermal-scopes",
+      "name": "Mini Thermal Scope Line",
+      "schematic": "monocular",
+      "note_path": null,
+      "intro_md": "Compact irARM thermal monoculars with a 12 µm detector and 20 mm eye relief. Each comes as a complete kit: monocular, two CR123A batteries, cloth and case.",
+      "more_md": "",
+      "sort_order": 20,
+      "is_visible": true
+    },
+    {
+      "slug": "media-processors",
+      "name": "Next Level Media Processors",
+      "schematic": "soc",
+      "note_path": "/next-level-media-processors/",
+      "intro_md": "Media processors are advanced microprocessors optimized for high-performance multimedia: video encoding and decoding, graphics and audio processing, in devices from smartphones and tablets to televisions and gaming consoles.",
+      "more_md": "",
+      "sort_order": 30,
+      "is_visible": true
+    },
+    {
+      "slug": "oled-displays",
+      "name": "oLED Displays",
+      "schematic": "oled",
+      "note_path": "/oled-displays/",
+      "intro_md": "oLED (organic light emitting diode) displays use organic compounds to emit light when an electric current is applied. Each pixel emits its own light independently, rather than relying on a backlight, so blacks are true, contrast is high and viewing angles are wide.",
+      "more_md": "",
+      "sort_order": 40,
+      "is_visible": true
+    },
+    {
+      "slug": "flcos-displays",
+      "name": "FLCOS Displays",
+      "schematic": "flcos",
+      "note_path": "/flcos-displays/",
+      "intro_md": "FLCOS (ferroelectric liquid crystal on silicon) displays are microdisplays that use a ferroelectric liquid crystal layer to modulate light. They serve heads-up displays, projectors and near-eye displays, with high resolution, high contrast and low power consumption.",
+      "more_md": "",
+      "sort_order": 50,
+      "is_visible": true
+    },
+    {
+      "slug": "components",
+      "name": "Components & OEM",
+      "schematic": "none",
+      "note_path": null,
+      "intro_md": "Components for your own products, from ferroelectric LCDs and LEDs to crystal units and automotive parts. Tell us what you are building and ask for a quote.",
+      "more_md": "",
+      "sort_order": 60,
+      "is_visible": true
+    },
+    {
+      "slug": "software",
+      "name": "Software Engineering & Smart Integration",
+      "schematic": "none",
+      "note_path": "/engineering/#software-engineering",
+      "intro_md": "End-to-end software development for smart and connected devices, from low-level firmware to intuitive mobile and web applications. Our solutions optimize image and video stream processing, real-time data collection, and secure communication between hardware and the cloud.",
+      "more_md": "## What we supply\n\n- Thermal imaging cameras\n- Infrared cameras\n- Downloadable computer software for processing digital images\n- Downloadable software for processing images, graphics and text\n- Downloadable software for machine learning for use in robots\n- Downloadable computer software using machine learning for creating data models\n- Downloadable computer software using machine learning for developing predictive models\n- Downloadable software for processing digital images of the anatomy for diagnosis and treatment\n- Downloadable computer software for computer vision\n- Recorded computer software and hardware for artificial intelligence and machine vision sold as a unit\n- Recorded computer software using artificial intelligence (AI) for object detection, object recognition, image classification, visual target tracking, and neural-network inference",
+      "sort_order": 70,
+      "is_visible": true
+    }
+  ],
+  "documents": [
+    {
+      "scope": "site",
+      "title": "AEMC Component Catalog",
+      "kind": "catalog",
+      "file_path": "/files/aemc-component-catalog.pdf"
+    },
+    {
+      "scope": "category:software",
+      "title": "NPU Lock – AI SDK & NPU Acceleration Platform",
+      "kind": "datasheet",
+      "file_path": "/files/npu-lock-ai-sdk-npu-acceleration-platform.pdf"
+    },
+    {
+      "scope": "category:software",
+      "title": "NPU Lock Autopilot Integration",
+      "kind": "datasheet",
+      "file_path": "/files/npu-lock-autopilot-integration.pdf"
+    }
+  ]
+}

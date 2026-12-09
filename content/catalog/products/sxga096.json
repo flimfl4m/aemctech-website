@@ -1,0 +1,134 @@
+{
+  "slug": "sxga096",
+  "category": "oled-displays",
+  "name": "SXGA+096",
+  "sku": "SXGA+096",
+  "highlights": [
+    "1400 × 1050",
+    "0.96″",
+    "60 Hz",
+    "Dual LVDS",
+    "Up to 16000 cd/m²"
+  ],
+  "specs": [
+    {
+      "title": "Key figures",
+      "rows": [
+        {
+          "label": "Resolution",
+          "value": "1400 × 1050",
+          "key": "resolution"
+        },
+        {
+          "label": "Display area",
+          "value": "19.6 mm × 14.7 mm (0.96″ diagonal)",
+          "key": "display_size"
+        },
+        {
+          "label": "Pixel size",
+          "value": "14 µm × 14 µm (mono green)",
+          "key": "pixel_size"
+        },
+        {
+          "label": "Pixel arrangement",
+          "value": "RGB bar",
+          "key": "pixel_arrangement"
+        },
+        {
+          "label": "Input video signal format",
+          "value": "Dual LVDS",
+          "key": "interface"
+        },
+        {
+          "label": "Structure size",
+          "value": "28 mm × 24.7 mm × 4.3 mm",
+          "key": "dimensions"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [
+    {
+      "title": "Product characteristics",
+      "head": [
+        "Type",
+        "Full color",
+        "Mono green"
+      ],
+      "rows": [
+        [
+          "Resolution",
+          "1400 × 1050",
+          "1400 × 1050"
+        ],
+        [
+          "Reserve physical pixels",
+          "1440 × 1060",
+          "1440 × 1060"
+        ],
+        [
+          "Sub-pixel size",
+          "14 µm × 4.66 µm, 14 µm × 4.66 µm, 14 µm × 4.68 µm",
+          "14 µm × 14 µm"
+        ],
+        [
+          "Typical refresh rate",
+          "60 Hz",
+          "60 Hz"
+        ],
+        [
+          "Maximum brightness",
+          "5000 cd/m²",
+          "16000 cd/m²"
+        ],
+        [
+          "Recommended brightness range",
+          "40 cd/m² – 5000 cd/m²",
+          "0 cd/m² – 16000 cd/m²"
+        ],
+        [
+          "Voltage",
+          "1.8 V, 3.3 V, 5 V",
+          "1.8 V, 3.3 V, 5 V"
+        ]
+      ]
+    }
+  ],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_90c6326aad1412737d1b7f4e940bb459.jpg",
+      "alt": "SXGA+096 OLED microdisplay showing a full color picture, front view"
+    },
+    {
+      "file": "2024_06_7e399e52d1d764c0e678407456aafa9a.jpg",
+      "alt": "SXGA+096 OLED microdisplay in mono green, front view"
+    },
+    {
+      "file": "2024_06_f641c2c62dccf0a1fdee99683f0a690a.jpg",
+      "alt": "SXGA+096 OLED microdisplay in full color, three-quarter view"
+    },
+    {
+      "file": "2024_06_ac2e9b9e75e19bcaaccc1f28169d9e05.jpg",
+      "alt": "SXGA+096 OLED microdisplay in mono green, three-quarter view"
+    },
+    {
+      "file": "2024_06_43e877c4c9e40e24f578c7e59f76ccee.jpg",
+      "alt": "SXGA+096 OLED microdisplay, rear with its connector"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "fhd120",
+    "sxga060",
+    "hd036",
+    "xga061"
+  ],
+  "summary": "A 0.96″ OLED microdisplay: 1400 × 1050, full color or mono green, for AR/VR head-mounted products and other near-eye displays.",
+  "description_md": "A high-brightness, high-color-gamut, high-resolution display. This new generation of customized products can be widely used in AR/VR head-mounted products and other near-eye display devices.\n\n## Product features\n\n- High brightness, high contrast, high color gamut\n- Dual LVDS interface, compatible with the VESA/JEIDA standard video format\n- Supports the I2C universal serial protocol: image movement, mirror display and brightness/contrast adjustment are configured online\n- Built-in temperature sensor for automatic temperature-brightness-Gamma calibration, for a consistent display across temperatures\n- Built-in PWM dimming, for consistent color temperature and Gamma across the full brightness range",
+  "sort_order": 30
+}

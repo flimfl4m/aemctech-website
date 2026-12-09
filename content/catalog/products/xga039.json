@@ -1,0 +1,173 @@
+{
+  "slug": "xga039",
+  "category": "oled-displays",
+  "name": "XGA039",
+  "sku": "XGA039",
+  "highlights": [
+    "1024 × 768",
+    "0.39″",
+    "7.8 µm",
+    "Up to 8000 nit",
+    "10000:1"
+  ],
+  "specs": [
+    {
+      "title": "Key figures",
+      "rows": [
+        {
+          "label": "Resolution",
+          "value": "1024 × 768",
+          "key": "resolution"
+        },
+        {
+          "label": "Display size",
+          "value": "0.39″ (8.14 mm × 6.15 mm)",
+          "key": "display_size"
+        },
+        {
+          "label": "Pixel size",
+          "value": "7.8 µm × 7.8 µm",
+          "key": "pixel_size"
+        },
+        {
+          "label": "Pixel arrangement",
+          "value": "RGB hexagon",
+          "key": "pixel_arrangement"
+        },
+        {
+          "label": "Video interface",
+          "value": "24bit-RGB, 8/16/24bit-YUV, ITU-R BT656",
+          "key": "interface"
+        },
+        {
+          "label": "Contrast",
+          "value": "10000:1"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "−20 °C to +65 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [
+    {
+      "title": "Product characteristics",
+      "head": [
+        "Product series",
+        "GZ039PBC01",
+        "GZ039PBC06",
+        "GZ039PBG01",
+        "GZ039PBG03",
+        "GZ039PBC07"
+      ],
+      "rows": [
+        [
+          "Features",
+          "Low voltage color",
+          "High performance color",
+          "High brightness single green",
+          "Ultra brightness single green",
+          "Ultra brightness full color"
+        ],
+        [
+          "Maximum brightness",
+          "200 nit",
+          "400 nit",
+          "1000 nit",
+          "8000 nit",
+          "4000 nit"
+        ],
+        [
+          "Typical brightness",
+          "150 nit",
+          "200 nit",
+          "500 nit",
+          "4000 nit",
+          "4000 nit"
+        ],
+        [
+          "Typical power consumption",
+          "150 mW",
+          "120 mW",
+          "90 mW",
+          "130 mW",
+          "270 mW"
+        ],
+        [
+          "Brightness uniformity",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Grayscale",
+          "Level 256",
+          "Level 256",
+          "Level 256",
+          "Level 256",
+          "Level 256"
+        ],
+        [
+          "Refresh rate",
+          "25 Hz – 75 Hz",
+          "25 Hz – 75 Hz",
+          "25 Hz – 75 Hz",
+          "25 Hz – 75 Hz",
+          "25 Hz – 75 Hz"
+        ],
+        [
+          "Supply voltage, analog",
+          "+3.3 V",
+          "+5 V",
+          "+5 V",
+          "+5 V",
+          "+5 V"
+        ],
+        [
+          "Supply voltage, digital",
+          "+1.8 V",
+          "+1.8 V",
+          "+1.8 V",
+          "+1.8 V",
+          "+1.8 V"
+        ]
+      ]
+    }
+  ],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_3a14fb664936c97c1b0b1b9417e40ee5.png",
+      "alt": "XGA039 OLED microdisplay, lit, three-quarter view"
+    },
+    {
+      "file": "2024_06_f7e73b207debedb6fe82af2a0af5751b.png",
+      "alt": "XGA039 OLED microdisplay, unlit, three-quarter view"
+    },
+    {
+      "file": "2024_06_d9760b0b34786b239daadea55af384c7.png",
+      "alt": "XGA039 OLED microdisplay, rear with its connector"
+    },
+    {
+      "file": "2024_06_4133376966de8df7d53cb660f4999695.png",
+      "alt": "XGA039 OLED microdisplay, rear view of the board and connector"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "xga061",
+    "svga060",
+    "hd036",
+    "sxga060"
+  ],
+  "summary": "A 0.39″ OLED microdisplay series: 1024 × 768, 7.8 µm pixels, for night vision, thermal imaging, HMD, digital sight, EVF and FPV.",
+  "description_md": "The XGA039 series has a resolution of 1024 × 768, a 0.39″ display size and a 7.8 µm pixel size. Basic full color, high-brightness full color and high-brightness single green are available. The series is widely used in night vision, thermal imaging, HMD, digital sight, EVF, FPV and other scenarios.\n\n## Product features\n\n- Supports 24bit-RGB and 8/16/24bit-YCbCr\n- Low power consumption, with PWM dimming for consistent white balance\n- High contrast, built-in Gamma with adjustable curve\n- Digital brightness and contrast adjustment\n- Built-in temperature sensor that reads the screen temperature in real time\n- Adaptive brightness, for a clear display at high and low temperature\n- Horizontal and vertical image mirroring, and free adjustment of the display position\n- Compatible with low-resolution images, displayed anywhere on the screen",
+  "sort_order": 20
+}

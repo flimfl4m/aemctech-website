@@ -1,0 +1,23 @@
+{
+  "routes": ["about-us", "products", "engineering", "markets", "news", "contact-us", "oled-displays", "flcos-displays", "next-level-media-processors", "cart", "checkout", "404", "admin", "privacy-policy", "terms-and-conditions", "styleguide"],
+  "stubs": {
+    "shop": "/products/#order-online",
+    "my-account": "/contact-us/",
+    "mobile-application-design": "/engineering/#mobile-application-design",
+    "our-services": "/engineering/",
+    "our-story": "/about-us/",
+    "products-old": "/products/",
+    "products-old-2": "/products/",
+    "news-old": "/news/",
+    "category/uncategorized": "/news/",
+    "product-category/thermal-cores-and-components": "/products/#thermal-cores",
+    "product-category/mini-thermal-scope": "/products/#thermal-scopes",
+    "product-category/next-level-media-processors": "/products/#media-processors",
+    "product-category/oled-displays": "/products/#oled-displays",
+    "product-category/flcos": "/products/#flcos-displays",
+    "product-category/components-oem": "/products/#components",
+    "global-styles": "/",
+    "sample-page": "/"
+  },
+  "system": ["api", "private", "assets", "uploads", "files", "og", "icons", "product", "product-category", "category", "index", "wp-admin", "wp-content", "wp-includes", "wp-login", "x-template", "cgi-bin"]
+}

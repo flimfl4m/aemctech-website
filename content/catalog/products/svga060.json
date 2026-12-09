@@ -1,0 +1,163 @@
+{
+  "slug": "svga060",
+  "category": "oled-displays",
+  "name": "SVGA060",
+  "sku": "SVGA060",
+  "highlights": [
+    "800 × 600",
+    "0.6″",
+    "15 µm",
+    "Up to 10000 nit",
+    "10000:1"
+  ],
+  "specs": [
+    {
+      "title": "Key figures",
+      "rows": [
+        {
+          "label": "Resolution",
+          "value": "800 × 600",
+          "key": "resolution"
+        },
+        {
+          "label": "Display size",
+          "value": "0.6″ (12.0 mm × 9.0 mm)",
+          "key": "display_size"
+        },
+        {
+          "label": "Pixel size",
+          "value": "15 µm × 15 µm",
+          "key": "pixel_size"
+        },
+        {
+          "label": "Pixel arrangement",
+          "value": "RGB bar",
+          "key": "pixel_arrangement"
+        },
+        {
+          "label": "Video interface",
+          "value": "24bit-RGB, 8/16/24bit-YUV, ITU-R",
+          "key": "interface"
+        },
+        {
+          "label": "Contrast",
+          "value": "10000:1"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "−45 °C to +65 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [
+    {
+      "title": "Product characteristics",
+      "head": [
+        "Product series",
+        "OLP060SVC01",
+        "OLP060SVC02",
+        "OLP060SVG01",
+        "OLP060SVC03"
+      ],
+      "rows": [
+        [
+          "Features",
+          "Low power full color",
+          "High brightness full color",
+          "Ultra brightness single green",
+          "Ultra brightness full color"
+        ],
+        [
+          "Maximum brightness",
+          "300 nit",
+          "800 nit",
+          "10000 nit",
+          "4000 nit"
+        ],
+        [
+          "Typical brightness",
+          "100 nit",
+          "800 nit",
+          "5000 nit",
+          "4000 nit"
+        ],
+        [
+          "Typical power consumption",
+          "40 mW @ 25 Hz",
+          "300 mW",
+          "150 mW",
+          "360 mW"
+        ],
+        [
+          "Brightness uniformity",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Grayscale",
+          "Level 256",
+          "Level 256",
+          "Level 256",
+          "Level 256"
+        ],
+        [
+          "Refresh rate",
+          "25 Hz – 75 Hz",
+          "25 Hz – 75 Hz",
+          "25 Hz – 75 Hz",
+          "25 Hz – 75 Hz"
+        ],
+        [
+          "Supply voltage, analog",
+          "+5 V",
+          "+5 V",
+          "+5 V",
+          "+5 V"
+        ],
+        [
+          "Supply voltage, digital",
+          "+1.8 V",
+          "+1.8 V",
+          "+1.8 V",
+          "+1.8 V"
+        ]
+      ]
+    }
+  ],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_826f74e4f506310df65e273aa522a807.png",
+      "alt": "SVGA060 OLED microdisplay, lit, three-quarter view"
+    },
+    {
+      "file": "2024_06_cb0482fb3c1b4b49bb70ac891f94f069.png",
+      "alt": "SVGA060 OLED microdisplay, front view"
+    },
+    {
+      "file": "2024_06_e6d351133330b3d414b7d54d7a71bd17.jpg",
+      "alt": "SVGA060 OLED microdisplay, lit, front view"
+    },
+    {
+      "file": "2024_06_07524a39a57db551d9bf143a7bd2fe9e.png",
+      "alt": "SVGA060 OLED microdisplay, rear with its connector"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "sxga060",
+    "xga061",
+    "xga039",
+    "hd036"
+  ],
+  "summary": "A 0.6″ OLED microdisplay series: 800 × 600, 15 µm pixels. The entry-level flagship for high-end observation and sighting.",
+  "description_md": "The SVGA060 series has a resolution of 800 × 600, a display size of 0.6″ and a pixel size of 15 µm. It comes in various display types such as basic full color, high-brightness full color and high-brightness single green, and is the company’s entry-level flagship in high-end observation, sighting and other fields.\n\n## Product features\n\n- Supports 24bit-RGB, 8/16/24bit-YCbCr and BT.656\n- Ultra-low-power mode for extreme low-power designs\n- PWM dimming mode to keep white balance consistent\n- High contrast, built-in Gamma with adjustable curve\n- Digital brightness and contrast adjustment\n- Built-in temperature sensor that reads the screen temperature in real time\n- Display position adjustment and a timing movement function\n- Horizontal and vertical image mirroring",
+  "sort_order": 50
+}

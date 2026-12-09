@@ -1,0 +1,169 @@
+{
+  "slug": "640-mini",
+  "category": "thermal-scopes",
+  "name": "irARM 640-Mini",
+  "sku": "",
+  "highlights": [
+    "640 × 480",
+    "12 µm",
+    "23.16° × 17.37°",
+    "1× – 8× zoom",
+    "1.5 h of video",
+    "235 g"
+  ],
+  "specs": [
+    {
+      "title": "Optics and imaging",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "640 × 480, 12 µm",
+          "key": "detector"
+        },
+        {
+          "label": "Lens",
+          "value": "19 mm lens system, 1.0× optical magnification",
+          "key": "lens"
+        },
+        {
+          "label": "Field of view",
+          "value": "23.16° (H) × 17.37° (V)"
+        },
+        {
+          "label": "Digital zoom",
+          "value": "1× – 8× continuous"
+        },
+        {
+          "label": "Eye relief",
+          "value": "20 mm",
+          "key": "eye_relief"
+        },
+        {
+          "label": "Display",
+          "value": "Quad-VGA (1280 × 960) with active on-screen graphics, 60 Hz",
+          "key": "display"
+        }
+      ]
+    },
+    {
+      "title": "Storage and links",
+      "rows": [
+        {
+          "label": "Memory",
+          "value": "Up to 1,000 images and 1.5 hours of video"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth 4.3 and optional Wi-Fi; USB accessories",
+          "key": "connectivity"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Size",
+          "value": "114 × 63 × 70 mm (4.5 × 2.5 × 2.75 in)",
+          "key": "dimensions"
+        },
+        {
+          "label": "Weight",
+          "value": "235 grams",
+          "key": "weight"
+        },
+        {
+          "label": "Batteries",
+          "value": "2× CR123A",
+          "key": "power"
+        }
+      ]
+    },
+    {
+      "title": "In the box",
+      "rows": [
+        {
+          "label": "Package",
+          "value": "Monocular, 2× CR123A batteries, cloth, case"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": 328400,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": "23.16",
+  "fov_v": "17.37",
+  "images": [
+    {
+      "file": "2023_03_mini-640-thermal-scope-frontview.webp",
+      "alt": "irARM 640-Mini, front view"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-backview.webp",
+      "alt": "irARM 640-Mini, back view"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-sideview-left.webp",
+      "alt": "irARM 640-Mini, seen from above, controls to the left"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-sideview-left.webp",
+      "alt": "irARM 640-Mini on its mount, left side"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-sideview-right.webp",
+      "alt": "irARM 640-Mini on its mount, front side"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-sideview-back.webp",
+      "alt": "irARM 640-Mini on its mount, back side"
+    },
+    {
+      "file": "2023_03_mini-640-thermal-scope-mounted-frontview-top.webp",
+      "alt": "irARM 640-Mini on its mount, seen from above"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount.webp",
+      "alt": "irARM 640-Mini on a helmet mount"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount-front.webp",
+      "alt": "irARM 640-Mini on a helmet mount, front view"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount-sideView-1.webp",
+      "alt": "irARM 640-Mini on a helmet mount, side view"
+    },
+    {
+      "file": "2023_03_mini-640-helmet-mount-top.webp",
+      "alt": "irARM 640-Mini on a helmet mount, seen from above"
+    },
+    {
+      "file": "2023_03_irARM-640-Mini-mounted-on-a-helmet.webp",
+      "alt": "irARM Mini mounted on a helmet"
+    },
+    {
+      "file": "2023_03_irARM-640-Mini-on-a-womans-helmet.webp",
+      "alt": "irARM Mini worn on a helmet in the forest"
+    },
+    {
+      "file": "2023_03_irARM-640-Mini-on-a-womans-head.webp",
+      "alt": "irARM Mini worn on a helmet, seen from the side"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "320-mini",
+    "pvst-640-19",
+    "pvst-640-25"
+  ],
+  "summary": "A compact thermal scope with a 640 × 480, 12 µm detector, a 19 mm lens system and a Quad-VGA display. 235 grams, two-year warranty.",
+  "description_md": "The irARM 640-Mini Thermal Scope is a compact and versatile thermal imaging device for professional applications, built around a 640 × 480, 12 µm detector.\n\nIts 19 mm lens system with 1.0× optical magnification and continuous 1× to 8× digital zoom provides clear and adaptable thermal imaging, with digital enhancement and colorization for improved clarity in various conditions. An eye relief of 20 mm and a field of view of 23.16° (H) × 17.37° (V) make for comfortable viewing.\n\nThe unit stores up to 1,000 images and 1.5 hours of video. Connectivity includes Bluetooth 4.3 and optional Wi-Fi, with support for USB accessories like a CMOS camera or rangefinder. The Quad-VGA (1280 × 960) display with active on-screen graphics runs at a 60 Hz refresh rate.\n\n## Options\n\n- External battery\n- USB video streaming and Wi-Fi video streaming\n- Graphic shot counter and graphic compass\n- On-screen controls and application controls\n- Guided reticles\n\n## In the package\n\nMonocular, 2× CR123A batteries, a cloth and a durable case. Backed by a two-year warranty.",
+  "sort_order": 10
+}

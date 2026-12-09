@@ -1,0 +1,124 @@
+{
+  "slug": "truvision-1280",
+  "category": "thermal-cores",
+  "name": "TruVision 1280",
+  "sku": "",
+  "highlights": [
+    "1280 × 1024",
+    "12 µm",
+    "1× – 8× zoom",
+    "Integrated eMMC",
+    "30 FPS USB streaming",
+    "Wi-Fi streaming"
+  ],
+  "specs": [
+    {
+      "title": "Imaging",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "1280 × 1024",
+          "key": "detector"
+        },
+        {
+          "label": "Pixel pitch",
+          "value": "12 µm",
+          "key": "pixel_pitch"
+        },
+        {
+          "label": "Spectral range",
+          "value": "LWIR",
+          "key": "spectral_range"
+        },
+        {
+          "label": "Output resolution",
+          "value": "1280 × 1024"
+        },
+        {
+          "label": "Non-uniformity correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Digital zoom",
+          "value": "1× – 8× continuous"
+        },
+        {
+          "label": "Image orientation",
+          "value": "Adjustable"
+        }
+      ]
+    },
+    {
+      "title": "Integration",
+      "rows": [
+        {
+          "label": "Storage",
+          "value": "Integrated eMMC"
+        },
+        {
+          "label": "Recording",
+          "value": "Video and still image"
+        },
+        {
+          "label": "USB streaming",
+          "value": "30 FPS"
+        },
+        {
+          "label": "Wi-Fi streaming",
+          "value": "Video stream over SDIO"
+        },
+        {
+          "label": "Control channels",
+          "value": "UART or USB"
+        },
+        {
+          "label": "Peripheral channels",
+          "value": "I2C, SDIO"
+        }
+      ]
+    },
+    {
+      "title": "Environment",
+      "rows": [
+        {
+          "label": "Operating temperature",
+          "value": "−40 °C to +85 °C"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "−50 °C to +105 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2026_03_1280-thermal-core-800x800-contrast.webp",
+      "alt": "TruVision 1280 thermal core, front view with the detector window"
+    },
+    {
+      "file": "2024_08_truevision-core-1280-c.webp",
+      "alt": "TruVision 1280 thermal core from behind, with cooling fins and connector"
+    },
+    {
+      "file": "2024_08_truevision-core-1280-1.webp",
+      "alt": "TruVision 1280 thermal core and a smaller TruVision core beside a 1-euro coin for scale"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-1280-pro-max",
+    "truvision-1280-50-kit",
+    "truvision-1024-35-kit",
+    "truvision-640"
+  ],
+  "summary": "A 1280 × 1024, 12 µm LWIR thermal core with integrated eMMC storage, 30 FPS USB streaming and Wi-Fi streaming.",
+  "description_md": "The Erglon TruVision 1280 Thermal Core offers exceptional imaging capabilities for a wide range of applications. With a 1280 × 1024 array format, 12 µm pixel pitch and LWIR spectral range, it delivers high-quality, detailed images and videos with an output resolution of 1280 × 1024.\n\nA built-in shutter with FFC and non-uniformity correction keep images clear and accurate. With a 1× to 8× continuous digital zoom and adjustable image orientation, you can easily adjust the viewing angle to suit your needs.\n\nIntegrated eMMC storage records both videos and still images. USB streaming at 30 FPS and Wi-Fi streaming transmit the video stream over SDIO. The core is controlled via UART or USB and offers I2C and SDIO peripheral channels.\n\n## Options\n\n- Battery charging\n- Graphic shot counter and graphic compass\n- On-screen controls\n- Guided reticles\n\n## Applications\n\nFrom surveillance and security to hunting and outdoor activities, in temperatures from −40 °C to +85 °C.\n\n## Core features\n\n- **8 display palette styles**\n- **Long detection range:** human detection up to 3900 m when equipped with a 75 mm lens\n- **Built-in PiP** (picture in picture) mode\n- **Energy saving**\n- **Wi-Fi streaming**\n- **Quick start-up:** below 3 seconds",
+  "sort_order": 30
+}

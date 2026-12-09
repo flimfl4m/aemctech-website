@@ -1,0 +1,28 @@
+{
+  "slug": "leds-for-lighting",
+  "category": "components",
+  "name": "LEDs for lighting",
+  "sku": "LEDs",
+  "highlights": [],
+  "specs": [],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_1.png",
+      "alt": "An LED for lighting"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "ferroelectric-lcds",
+    "automotive-components"
+  ],
+  "summary": "LEDs for lighting. Request a quote for your application.",
+  "description_md": "",
+  "sort_order": 20
+}

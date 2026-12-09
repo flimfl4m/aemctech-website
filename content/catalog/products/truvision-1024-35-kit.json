@@ -1,0 +1,165 @@
+{
+  "slug": "truvision-1024-35-kit",
+  "category": "thermal-cores",
+  "name": "TruVision 1024-35 Kit",
+  "sku": "",
+  "highlights": [
+    "1024 × 980",
+    "12 µm",
+    "20.1° × 18.9°",
+    "60 Hz",
+    "USB 3.0 · 30 FPS",
+    "Integrated eMMC"
+  ],
+  "specs": [
+    {
+      "title": "Imaging",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "1024 × 980",
+          "key": "detector"
+        },
+        {
+          "label": "Pixel pitch",
+          "value": "12 µm",
+          "key": "pixel_pitch"
+        },
+        {
+          "label": "Spectral range",
+          "value": "LWIR 8 µm – 14 µm",
+          "key": "spectral_range"
+        },
+        {
+          "label": "Lens",
+          "value": "35 mm",
+          "key": "lens"
+        },
+        {
+          "label": "Field of view",
+          "value": "20.1° (H) × 18.9° (V)"
+        },
+        {
+          "label": "Frame rate",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Digital zoom",
+          "value": "1× – 8× continuous"
+        },
+        {
+          "label": "Output video resolution",
+          "value": "1280 × 1024"
+        },
+        {
+          "label": "Image orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Non-uniformity correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Rewritable each frame"
+        }
+      ]
+    },
+    {
+      "title": "Integration",
+      "rows": [
+        {
+          "label": "Video channels",
+          "value": "CMOS, LVDS, USB",
+          "key": "interface"
+        },
+        {
+          "label": "Control channels",
+          "value": "UART or USB"
+        },
+        {
+          "label": "Peripheral channels",
+          "value": "I2C, SDIO"
+        },
+        {
+          "label": "Storage",
+          "value": "Integrated eMMC"
+        },
+        {
+          "label": "Recording",
+          "value": "Video and still image"
+        },
+        {
+          "label": "USB streaming",
+          "value": "30 FPS USB 3.0 streaming"
+        },
+        {
+          "label": "Wi-Fi streaming",
+          "value": "Video stream over SDIO"
+        },
+        {
+          "label": "Input voltage",
+          "value": "3.3 VDC"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Module size",
+          "value": "36 × 38.7 × 25.8 mm",
+          "key": "dimensions"
+        },
+        {
+          "label": "Module weight",
+          "value": "20 g",
+          "key": "weight"
+        }
+      ]
+    },
+    {
+      "title": "Environment",
+      "rows": [
+        {
+          "label": "Operating temperature",
+          "value": "−40 °C to +85 °C"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "−50 °C to +105 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": 659900,
+  "sale_price_cents": null,
+  "video_url": "/files/video/truvision-1280-core.mp4",
+  "fov_h": "20.1",
+  "fov_v": "18.9",
+  "images": [
+    {
+      "file": "2024_08_1280-thermal-core-800x800-contrast.webp",
+      "alt": "TruVision 1024-35 Kit: the thermal core, front view with the detector window"
+    },
+    {
+      "file": "2024_08_truevision-core-1280-c.webp",
+      "alt": "TruVision 1024-35 Kit: the thermal core from behind, with cooling fins and connector"
+    },
+    {
+      "file": "2024_08_truevision-core-1280-1.webp",
+      "alt": "TruVision 1024-35 Kit: the thermal core and a smaller TruVision core beside a 1-euro coin for scale"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-1280-50-kit",
+    "truvision-1280",
+    "truvision-1280-pro-max",
+    "640-mini"
+  ],
+  "summary": "A 1024 × 980, 12 µm thermal core kit with a 20.1° × 18.9° field of view, 60 Hz frame rate, USB 3.0 and Wi-Fi streaming.",
+  "description_md": "The irARM TruVision 1024-35 Thermal Core Kit delivers high-performance LWIR imaging with a 1024 × 980 detector and 12 µm pixel pitch. Its 20.1° × 18.9° field of view and 60 Hz frame rate suit fast-moving targets in surveillance, UAV payloads and industrial inspection.\n\nA built-in shutter with FFC provides automatic non-uniformity correction for consistent image quality across a wide range of conditions. The system supports continuous digital zoom from 1× to 8× and adjustable image orientation for flexible mounting and integration. Symbol overlays can be rewritten for each frame.\n\nIntegrated eMMC storage records video and stills, with high-speed USB 3.0 streaming at 30 FPS and wireless video transmission via SDIO-based Wi-Fi. Control is available through UART or USB, and peripheral channels include I²C and SDIO. Video outputs are compatible with CMOS, LVDS and USB interfaces.\n\n## Options\n\n- Battery support\n- Guided reticles\n- On-screen overlays\n\n## Applications\n\nSurveillance, UAV payloads, industrial inspection, and portable and embedded systems.\n\n## Core features\n\n- **8 display palette styles**\n- **Long detection range:** human detection up to 3900 m when equipped with a 75 mm lens\n- **Built-in PiP** (picture in picture) mode\n- **Energy saving**\n- **Wi-Fi streaming**\n- **Quick start-up:** below 3 seconds",
+  "sort_order": 70
+}

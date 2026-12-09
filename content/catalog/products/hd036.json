@@ -1,0 +1,142 @@
+{
+  "slug": "hd036",
+  "category": "oled-displays",
+  "name": "HD036",
+  "sku": "HD036",
+  "highlights": [
+    "1280 × 720",
+    "0.36″",
+    "6.3 µm",
+    "4030 PPI",
+    "LVDS"
+  ],
+  "specs": [
+    {
+      "title": "Key figures",
+      "rows": [
+        {
+          "label": "Maximum display",
+          "value": "1280 × 720",
+          "key": "resolution"
+        },
+        {
+          "label": "Display size",
+          "value": "0.36″ (8.06 mm × 4.54 mm)",
+          "key": "display_size"
+        },
+        {
+          "label": "Pixel size",
+          "value": "6.3 µm × 6.3 µm",
+          "key": "pixel_size"
+        },
+        {
+          "label": "Pixel arrangement",
+          "value": "RGB hexagon",
+          "key": "pixel_arrangement"
+        },
+        {
+          "label": "Input video signal format",
+          "value": "LVDS",
+          "key": "interface"
+        },
+        {
+          "label": "Contrast",
+          "value": "10000:1"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "−20 °C to +65 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [
+    {
+      "title": "Product characteristics",
+      "head": [
+        "Product series",
+        "GZ036PCC02",
+        "GZ036PCH02"
+      ],
+      "rows": [
+        [
+          "Features",
+          "Ultra brightness color",
+          "Ultra brightness red and green two-color"
+        ],
+        [
+          "Maximum brightness range",
+          "3000 nit – 5000 nit",
+          "8000 nit – 12000 nit"
+        ],
+        [
+          "Typical brightness",
+          "4000 nit",
+          "10000 nit"
+        ],
+        [
+          "Typical power consumption",
+          "260 mW",
+          "260 mW"
+        ],
+        [
+          "Brightness uniformity",
+          "≥ 90%",
+          "≥ 90%"
+        ],
+        [
+          "Grayscale",
+          "Level 256",
+          "Level 256"
+        ],
+        [
+          "Refresh rate",
+          "25 Hz – 90 Hz",
+          "25 Hz – 90 Hz"
+        ],
+        [
+          "Supply voltage",
+          "+1.8 V, +6 V, −6 V",
+          "+1.8 V, +6 V, −6 V"
+        ]
+      ]
+    }
+  ],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_7dd9d0d60a50846790a271e35deaff51.png",
+      "alt": "HD036 OLED microdisplay, lit, with its flex cable"
+    },
+    {
+      "file": "2024_06_0755e967079a50a1cd210a14bd0db63c.png",
+      "alt": "HD036 OLED microdisplay, front view with its flex cable"
+    },
+    {
+      "file": "2024_06_931f2fb9d93f69f946cde7bbdf6a6a18.png",
+      "alt": "HD036 OLED microdisplay, unlit, three-quarter view"
+    },
+    {
+      "file": "2024_06_b72bd4e84cb50bb9ba8d42654575bffb.png",
+      "alt": "HD036 OLED microdisplay, rear three-quarter view"
+    },
+    {
+      "file": "2024_06_9130be3cd6dbb6baa328c039da926479.png",
+      "alt": "HD036 OLED microdisplay, rear view with its flex cable"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "xga039",
+    "fhd120",
+    "sxga096",
+    "xga061"
+  ],
+  "summary": "A 0.36″ silicon-based OLED microdisplay series: 1280 × 720, 6.3 µm pixels. The core flagship for high-end AR.",
+  "description_md": "The HD036 series of silicon-based OLED microdisplays has a resolution of 1280 × 720, a size of 0.36″ and a pixel size of 6.3 µm. High-brightness full color, red and green bi-color and single green are available. Thanks to its excellent brightness and color gamut, this series is our core flagship product in the high-end AR field.\n\n## Product features\n\n- 4000 nit high brightness, high contrast, high color gamut\n- 4030 PPI high pixel density, Real-RGB pixel design\n- Low power consumption, low heat generation, easy to miniaturize\n- LVDS interface, compatible with the VESA/JEIDA standard video format\n- Digital brightness and contrast adjustment\n- Built-in temperature sensor that reads the screen temperature in real time\n- Adaptive brightness adjustment to maintain brightness stability\n- Horizontal and vertical image mirroring, and free adjustment of the display position",
+  "sort_order": 60
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "truvision-640-pro",
+  "category": "thermal-cores",
+  "name": "TruVision 640 PRO",
+  "sku": "",
+  "highlights": [
+    "640 × 480",
+    "12 µm",
+    "AI SDK",
+    "USB 3.0 · MIPI · CMOS",
+    "1× – 8× zoom",
+    "12.5 g"
+  ],
+  "specs": [
+    {
+      "title": "Imaging",
+      "rows": [
+        {
+          "label": "Detector",
+          "value": "640 × 480",
+          "key": "detector"
+        },
+        {
+          "label": "Pixel pitch",
+          "value": "12 µm",
+          "key": "pixel_pitch"
+        },
+        {
+          "label": "Spectral range",
+          "value": "LWIR 8 µm – 14 µm",
+          "key": "spectral_range"
+        },
+        {
+          "label": "Non-uniformity correction",
+          "value": "Built-in shutter with FFC"
+        },
+        {
+          "label": "Frame rate",
+          "value": "Up to 60 Hz"
+        },
+        {
+          "label": "Digital zoom",
+          "value": "1× – 8× continuous"
+        },
+        {
+          "label": "Image orientation",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Symbol overlay",
+          "value": "Full overlay on every frame"
+        }
+      ]
+    },
+    {
+      "title": "Integration",
+      "rows": [
+        {
+          "label": "Video interfaces",
+          "value": "USB 3.0, MIPI, CMOS",
+          "key": "interface"
+        },
+        {
+          "label": "Control",
+          "value": "UART, USB 2.0, I2C, SDIO"
+        },
+        {
+          "label": "AI",
+          "value": "Edge AI SDK"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Size",
+          "value": "21 × 21 × 19 mm (with compact wings)",
+          "key": "dimensions"
+        },
+        {
+          "label": "Weight",
+          "value": "12.5 g",
+          "key": "weight"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2026_03_truvision-core-new-design-5.webp",
+      "alt": "TruVision 640 PRO thermal core, front three-quarter view with the square detector window"
+    },
+    {
+      "file": "2026_03_truvision-core-new-design.webp",
+      "alt": "TruVision 640 PRO thermal core with its shutter closed, front three-quarter view"
+    },
+    {
+      "file": "2026_03_TruVision-core-new-design-2-600x600-1.webp",
+      "alt": "TruVision 640 PRO thermal core, rear three-quarter view with connectors, flange and screws"
+    },
+    {
+      "file": "2026_03_truvision-core-new-design-3.webp",
+      "alt": "TruVision 640 PRO thermal core, side view showing the body and round flange"
+    },
+    {
+      "file": "2026_03_truvision-core-new-design-8.webp",
+      "alt": "TruVision 640 PRO thermal core from behind, showing its two connectors and compact wings"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-640",
+    "truvision-1280-pro-max",
+    "truvision-640-19-kit",
+    "erg1045-the-ultimate-thermal-isp-and-ai-processor"
+  ],
+  "summary": "A 640 × 480, 12 µm thermal core for integration into custom thermal systems, with AI SDK capabilities, USB 3.0, MIPI and CMOS interfaces.",
+  "description_md": "The AEMCTech TruVision 640 PRO Thermal Core is a high-resolution imaging module designed for integration into custom thermal systems, now enhanced with AI SDK capabilities. Its 640 × 480, 12 µm detector and LWIR 8 µm – 14 µm spectral range deliver detailed and precise thermal images for professional applications.\n\nWith a built-in shutter and FFC for non-uniformity correction, adjustable image orientation, and full symbol overlay on every frame, the 640 PRO ensures clear and reliable visual data in any environment. The upgraded interfaces, including USB 3.0, MIPI and CMOS, allow faster data streaming and seamless integration into modern imaging systems, while control via UART, USB 2.0, I2C and SDIO provides maximum flexibility.\n\nDigital zoom ranges from 1× to 8× continuous, and the lightweight 12.5 g module with compact wings (21 × 21 × 19 mm) makes integration into portable or stationary systems effortless.\n\n## Features and options\n\n- Wi-Fi and USB video streaming\n- Battery charging support\n- Graphic shot counter and compass overlay\n- On-screen controls and guided reticles\n\n## Applications\n\nSurveillance and security, industrial monitoring, and search and rescue. The 640 PRO combines the precision of a high-resolution thermal core with AI-enhanced functionality, so you can build smarter, more responsive thermal imaging solutions.",
+  "sort_order": 10
+}

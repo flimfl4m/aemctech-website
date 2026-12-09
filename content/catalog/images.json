@@ -1,0 +1,1035 @@
+{
+ "2023_03_mini-320-thermal-scope-frontside-view.webp": {
+  "base": "/assets/catalog/320-mini/mini-320-thermal-scope-frontside-view.4aa6a99d",
+  "ext": "webp",
+  "widths": [
+   480,
+   939
+  ],
+  "width": 939,
+  "height": 646,
+  "plate": "none"
+ },
+ "2023_03_mini-320-thermal-scope-sideview.webp": {
+  "base": "/assets/catalog/320-mini/mini-320-thermal-scope-sideview.99e6a02a",
+  "ext": "webp",
+  "widths": [
+   480,
+   515
+  ],
+  "width": 515,
+  "height": 673,
+  "plate": "none"
+ },
+ "2023_03_mini-320-thermal-scope-backside-view.webp": {
+  "base": "/assets/catalog/320-mini/mini-320-thermal-scope-backside-view.87d605d2",
+  "ext": "webp",
+  "widths": [
+   480,
+   739
+  ],
+  "width": 739,
+  "height": 716,
+  "plate": "none"
+ },
+ "2023_03_mini-320-thermal-scope-topview.webp": {
+  "base": "/assets/catalog/320-mini/mini-320-thermal-scope-topview.3d113895",
+  "ext": "webp",
+  "widths": [
+   480,
+   536
+  ],
+  "width": 536,
+  "height": 861,
+  "plate": "none"
+ },
+ "2023_03_mini-320-thermal-scope-frontview-copy.webp": {
+  "base": "/assets/catalog/320-mini/mini-320-thermal-scope-frontview-copy.7ac2fbd4",
+  "ext": "webp",
+  "widths": [
+   480,
+   853
+  ],
+  "width": 853,
+  "height": 544,
+  "plate": "none"
+ },
+ "2023_03_irARM-Mini-in-the-forest.webp": {
+  "base": "/assets/catalog/320-mini/irarm-mini-in-the-forest.255b233c",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "plate": "#b1b494"
+ },
+ "2023_03_irARM-Mini-on-a-cutted-wood.webp": {
+  "base": "/assets/catalog/320-mini/irarm-mini-on-a-cutted-wood.efffa66d",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "plate": "#baa79d"
+ },
+ "2023_03_irARM-640-Mini-mounted-on-a-helmet.webp": {
+  "base": "/assets/catalog/320-mini/irarm-640-mini-mounted-on-a-helmet.2afc7c34",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "plate": "#8c8a76"
+ },
+ "2023_03_irARM-640-Mini-on-a-womans-helmet.webp": {
+  "base": "/assets/catalog/320-mini/irarm-640-mini-on-a-womans-helmet.446b040b",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "plate": "#81847a"
+ },
+ "2023_03_irARM-640-Mini-on-a-womans-head.webp": {
+  "base": "/assets/catalog/320-mini/irarm-640-mini-on-a-womans-head.6b32c200",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "plate": "#828570"
+ },
+ "2023_03_mini-640-thermal-scope-frontview.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-thermal-scope-frontview.302e11c8",
+  "ext": "webp",
+  "widths": [
+   480,
+   955
+  ],
+  "width": 955,
+  "height": 635,
+  "plate": "none"
+ },
+ "2023_03_mini-640-thermal-scope-backview.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-thermal-scope-backview.0fd322b4",
+  "ext": "webp",
+  "widths": [
+   480,
+   848
+  ],
+  "width": 848,
+  "height": 660,
+  "plate": "none"
+ },
+ "2023_03_mini-640-thermal-scope-sideview-left.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-thermal-scope-sideview-left.6bd0fba8",
+  "ext": "webp",
+  "widths": [
+   480
+  ],
+  "width": 482,
+  "height": 934,
+  "plate": "none"
+ },
+ "2023_03_mini-640-thermal-scope-mounted-sideview-left.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-thermal-scope-mounted-sideview-left.81d716da",
+  "ext": "webp",
+  "widths": [
+   480,
+   960
+  ],
+  "width": 971,
+  "height": 804,
+  "plate": "none"
+ },
+ "2023_03_mini-640-thermal-scope-mounted-sideview-right.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-thermal-scope-mounted-sideview-right.6c6fc182",
+  "ext": "webp",
+  "widths": [
+   480,
+   960
+  ],
+  "width": 980,
+  "height": 824,
+  "plate": "none"
+ },
+ "2023_03_mini-640-thermal-scope-mounted-sideview-back.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-thermal-scope-mounted-sideview-back.59a763c7",
+  "ext": "webp",
+  "widths": [
+   480,
+   960
+  ],
+  "width": 991,
+  "height": 953,
+  "plate": "none"
+ },
+ "2023_03_mini-640-thermal-scope-mounted-frontview-top.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-thermal-scope-mounted-frontview-top.15b784e7",
+  "ext": "webp",
+  "widths": [
+   452
+  ],
+  "width": 452,
+  "height": 1079,
+  "plate": "none"
+ },
+ "2023_03_mini-640-helmet-mount.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-helmet-mount.5d86718d",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1056
+  ],
+  "width": 1056,
+  "height": 944,
+  "plate": "none"
+ },
+ "2023_03_mini-640-helmet-mount-front.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-helmet-mount-front.8004ad7b",
+  "ext": "webp",
+  "widths": [
+   480,
+   860
+  ],
+  "width": 860,
+  "height": 1060,
+  "plate": "none"
+ },
+ "2023_03_mini-640-helmet-mount-sideView-1.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-helmet-mount-sideview-1.1cef93aa",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1062
+  ],
+  "width": 1062,
+  "height": 928,
+  "plate": "none"
+ },
+ "2023_03_mini-640-helmet-mount-top.webp": {
+  "base": "/assets/catalog/640-mini/mini-640-helmet-mount-top.e8ffcabe",
+  "ext": "webp",
+  "widths": [
+   480,
+   631
+  ],
+  "width": 631,
+  "height": 1079,
+  "plate": "none"
+ },
+ "2024_06_2.png": {
+  "base": "/assets/catalog/automotive-components/2.64be5cb2",
+  "ext": "webp",
+  "widths": [
+   291
+  ],
+  "width": 291,
+  "height": 266,
+  "plate": "#ecf0f3"
+ },
+ "2024_06_3.png": {
+  "base": "/assets/catalog/crystal-units-crystal-oscillators/3.d9cfa27b",
+  "ext": "webp",
+  "widths": [
+   289
+  ],
+  "width": 289,
+  "height": 264,
+  "plate": "#eceff2"
+ },
+ "2024_06_Erglon-procesors-erg1045.webp": {
+  "base": "/assets/catalog/erg1045-the-ultimate-thermal-isp-and-ai-processor/erglon-procesors-erg1045.fb177b73",
+  "ext": "webp",
+  "widths": [
+   480,
+   960
+  ],
+  "width": 988,
+  "height": 1022,
+  "plate": "#ffffff"
+ },
+ "2024_06_4.png": {
+  "base": "/assets/catalog/ferroelectric-lcds/4.94efb268",
+  "ext": "webp",
+  "widths": [
+   289
+  ],
+  "width": 289,
+  "height": 262,
+  "plate": "#ecf0f3"
+ },
+ "2024_06_42bf721536696dcef1197deef1e893f4.png": {
+  "base": "/assets/catalog/fhd120/view-1.2c2d7686",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1218
+  ],
+  "width": 1218,
+  "height": 1003,
+  "plate": "none"
+ },
+ "2024_06_1f5b18bf50841df6f6a7027a7346d420.png": {
+  "base": "/assets/catalog/fhd120/view-2.26beb6cf",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1146
+  ],
+  "width": 1146,
+  "height": 788,
+  "plate": "none"
+ },
+ "2024_06_84b5d5aa6ffe9a3f2b711b1130dfd86f.png": {
+  "base": "/assets/catalog/fhd120/view-3.60704839",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1218
+  ],
+  "width": 1218,
+  "height": 1003,
+  "plate": "none"
+ },
+ "2024_06_71935d80aaf1e2fc2e72380cc5ebdfba.png": {
+  "base": "/assets/catalog/fhd120/view-4.55de8267",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1208
+  ],
+  "width": 1208,
+  "height": 996,
+  "plate": "none"
+ },
+ "2024_06_62afc6d393279e0a06d6c80305cb655d.png": {
+  "base": "/assets/catalog/fhd120/view-5.d217ac13",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1141
+  ],
+  "width": 1141,
+  "height": 789,
+  "plate": "none"
+ },
+ "2024_06_7dd9d0d60a50846790a271e35deaff51.png": {
+  "base": "/assets/catalog/hd036/view-1.7d661a08",
+  "ext": "webp",
+  "widths": [
+   299
+  ],
+  "width": 299,
+  "height": 249,
+  "plate": "none"
+ },
+ "2024_06_0755e967079a50a1cd210a14bd0db63c.png": {
+  "base": "/assets/catalog/hd036/view-2.3d243078",
+  "ext": "webp",
+  "widths": [
+   87
+  ],
+  "width": 87,
+  "height": 260,
+  "plate": "none"
+ },
+ "2024_06_931f2fb9d93f69f946cde7bbdf6a6a18.png": {
+  "base": "/assets/catalog/hd036/view-3.6274dbe0",
+  "ext": "webp",
+  "widths": [
+   276
+  ],
+  "width": 276,
+  "height": 230,
+  "plate": "none"
+ },
+ "2024_06_b72bd4e84cb50bb9ba8d42654575bffb.png": {
+  "base": "/assets/catalog/hd036/view-4.aa674d45",
+  "ext": "webp",
+  "widths": [
+   289
+  ],
+  "width": 289,
+  "height": 246,
+  "plate": "none"
+ },
+ "2024_06_9130be3cd6dbb6baa328c039da926479.png": {
+  "base": "/assets/catalog/hd036/view-5.eef552df",
+  "ext": "webp",
+  "widths": [
+   90
+  ],
+  "width": 90,
+  "height": 272,
+  "plate": "none"
+ },
+ "2024_06_1.png": {
+  "base": "/assets/catalog/leds-for-lighting/1.6265d138",
+  "ext": "webp",
+  "widths": [
+   292
+  ],
+  "width": 292,
+  "height": 266,
+  "plate": "#eceff3"
+ },
+ "2024_06_01.jpg": {
+  "base": "/assets/catalog/quad-vga-flcd-module/01.e4bd0036",
+  "ext": "webp",
+  "widths": [
+   480,
+   669
+  ],
+  "width": 669,
+  "height": 502,
+  "plate": "#ffffff"
+ },
+ "2024_06_02.jpg": {
+  "base": "/assets/catalog/quad-vga-flcd-module/02.5b77df0b",
+  "ext": "webp",
+  "widths": [
+   480,
+   844
+  ],
+  "width": 844,
+  "height": 494,
+  "plate": "#ffffff"
+ },
+ "2024_06_2.jpg": {
+  "base": "/assets/catalog/quad-vga-flcd-module/2.be245a70",
+  "ext": "webp",
+  "widths": [
+   441
+  ],
+  "width": 441,
+  "height": 371,
+  "plate": "#ffffff"
+ },
+ "2024_06_1.jpg": {
+  "base": "/assets/catalog/quad-vga-flcd-module/1.bc9aba56",
+  "ext": "webp",
+  "widths": [
+   480,
+   522
+  ],
+  "width": 522,
+  "height": 443,
+  "plate": "#ffffff"
+ },
+ "2024_06_3.jpg": {
+  "base": "/assets/catalog/quad-vga-flcd-module/3.de9cb6cb",
+  "ext": "webp",
+  "widths": [
+   395
+  ],
+  "width": 395,
+  "height": 264,
+  "plate": "#ffffff"
+ },
+ "2024_06_4.jpg": {
+  "base": "/assets/catalog/quad-vga-flcd-module/4.fb0f1ca3",
+  "ext": "webp",
+  "widths": [
+   480
+  ],
+  "width": 481,
+  "height": 283,
+  "plate": "#ffffff"
+ },
+ "2024_06_826f74e4f506310df65e273aa522a807.png": {
+  "base": "/assets/catalog/svga060/view-1.b6f7f33a",
+  "ext": "webp",
+  "widths": [
+   270
+  ],
+  "width": 270,
+  "height": 178,
+  "plate": "none"
+ },
+ "2024_06_cb0482fb3c1b4b49bb70ac891f94f069.png": {
+  "base": "/assets/catalog/svga060/view-2.521d0d48",
+  "ext": "webp",
+  "widths": [
+   249
+  ],
+  "width": 249,
+  "height": 194,
+  "plate": "none"
+ },
+ "2024_06_e6d351133330b3d414b7d54d7a71bd17.jpg": {
+  "base": "/assets/catalog/svga060/view-3.03fcf50c",
+  "ext": "webp",
+  "widths": [
+   480,
+   748
+  ],
+  "width": 748,
+  "height": 592,
+  "plate": "none"
+ },
+ "2024_06_07524a39a57db551d9bf143a7bd2fe9e.png": {
+  "base": "/assets/catalog/svga060/view-4.c9bc7229",
+  "ext": "webp",
+  "widths": [
+   270
+  ],
+  "width": 270,
+  "height": 177,
+  "plate": "none"
+ },
+ "2024_06_84b14ca027954044ccba825bb4f9a345.png": {
+  "base": "/assets/catalog/sxga060/view-1.1f3b91ab",
+  "ext": "webp",
+  "widths": [
+   328
+  ],
+  "width": 328,
+  "height": 221,
+  "plate": "none"
+ },
+ "2024_06_e4f498ca549b7b8e425b963ff223b20b.png": {
+  "base": "/assets/catalog/sxga060/view-2.a63cca18",
+  "ext": "webp",
+  "widths": [
+   268
+  ],
+  "width": 268,
+  "height": 210,
+  "plate": "none"
+ },
+ "2024_06_a615f50adfdcdc6b1e0e423d739a34e5.png": {
+  "base": "/assets/catalog/sxga060/view-3.cc20503b",
+  "ext": "webp",
+  "widths": [
+   301
+  ],
+  "width": 301,
+  "height": 203,
+  "plate": "none"
+ },
+ "2024_06_b6d0880240a0c408559869428e37d1b9.png": {
+  "base": "/assets/catalog/sxga060/view-4.d8773420",
+  "ext": "webp",
+  "widths": [
+   327
+  ],
+  "width": 327,
+  "height": 220,
+  "plate": "none"
+ },
+ "2024_06_90c6326aad1412737d1b7f4e940bb459.jpg": {
+  "base": "/assets/catalog/sxga096/view-1.1f751f04",
+  "ext": "webp",
+  "widths": [
+   480,
+   912
+  ],
+  "width": 912,
+  "height": 822,
+  "plate": "none"
+ },
+ "2024_06_7e399e52d1d764c0e678407456aafa9a.jpg": {
+  "base": "/assets/catalog/sxga096/view-2.6ff1bf93",
+  "ext": "webp",
+  "widths": [
+   480,
+   912
+  ],
+  "width": 912,
+  "height": 822,
+  "plate": "none"
+ },
+ "2024_06_f641c2c62dccf0a1fdee99683f0a690a.jpg": {
+  "base": "/assets/catalog/sxga096/view-3.0b53c1a8",
+  "ext": "webp",
+  "widths": [
+   480,
+   910
+  ],
+  "width": 910,
+  "height": 641,
+  "plate": "none"
+ },
+ "2024_06_ac2e9b9e75e19bcaaccc1f28169d9e05.jpg": {
+  "base": "/assets/catalog/sxga096/view-4.6697c504",
+  "ext": "webp",
+  "widths": [
+   480,
+   910
+  ],
+  "width": 910,
+  "height": 641,
+  "plate": "none"
+ },
+ "2024_06_43e877c4c9e40e24f578c7e59f76ccee.jpg": {
+  "base": "/assets/catalog/sxga096/view-5.51bd95a2",
+  "ext": "webp",
+  "widths": [
+   480,
+   906
+  ],
+  "width": 906,
+  "height": 820,
+  "plate": "none"
+ },
+ "2024_08_1280-thermal-core-800x800-contrast.webp": {
+  "base": "/assets/catalog/truvision-1024-35-kit/1280-thermal-core-800x800-contrast.03bd7263",
+  "ext": "webp",
+  "widths": [
+   480,
+   529
+  ],
+  "width": 529,
+  "height": 542,
+  "plate": "none"
+ },
+ "2024_08_truevision-core-1280-c.webp": {
+  "base": "/assets/catalog/truvision-1024-35-kit/truevision-core-1280-c.553f37e9",
+  "ext": "webp",
+  "widths": [
+   480,
+   501
+  ],
+  "width": 501,
+  "height": 483,
+  "plate": "none"
+ },
+ "2024_08_truevision-core-1280-1.webp": {
+  "base": "/assets/catalog/truvision-1024-35-kit/truevision-core-1280-1.fae93a5b",
+  "ext": "webp",
+  "widths": [
+   480,
+   665
+  ],
+  "width": 665,
+  "height": 542,
+  "plate": "#ffffff"
+ },
+ "2026_03_1280-thermal-core-800x800-contrast.webp": {
+  "base": "/assets/catalog/truvision-1280-pro-max/1280-thermal-core-800x800-contrast.03bd7263",
+  "ext": "webp",
+  "widths": [
+   480,
+   529
+  ],
+  "width": 529,
+  "height": 542,
+  "plate": "none"
+ },
+ "2024_08_ThruVision-19mm-Kit-side-view-smaller.webp": {
+  "base": "/assets/catalog/truvision-320-19-kit/truvision-19mm-kit-side-view-smaller.45f9ea64",
+  "ext": "webp",
+  "widths": [
+   480,
+   593
+  ],
+  "width": 593,
+  "height": 471,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision-19mm-Kit-front-view-smaller-600x600-1.webp": {
+  "base": "/assets/catalog/truvision-320-19-kit/truvision-19mm-kit-front-view-smaller-600x600-1.596658d7",
+  "ext": "webp",
+  "widths": [
+   430
+  ],
+  "width": 430,
+  "height": 415,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision-19mm-Kit-top-view-smaller.webp": {
+  "base": "/assets/catalog/truvision-320-19-kit/truvision-19mm-kit-top-view-smaller.c00aba9c",
+  "ext": "webp",
+  "widths": [
+   457
+  ],
+  "width": 457,
+  "height": 614,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision-9mm-Kit-side-view-smaller.webp": {
+  "base": "/assets/catalog/truvision-320-9-kit/truvision-9mm-kit-side-view-smaller.35fee6d1",
+  "ext": "webp",
+  "widths": [
+   480,
+   576
+  ],
+  "width": 576,
+  "height": 487,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision-9mm-Kit-front-view-smaller.webp": {
+  "base": "/assets/catalog/truvision-320-9-kit/truvision-9mm-kit-front-view-smaller.1aab57c7",
+  "ext": "webp",
+  "widths": [
+   480
+  ],
+  "width": 494,
+  "height": 518,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision-9mm-Kit-top-view-smaller.webp": {
+  "base": "/assets/catalog/truvision-320-9-kit/truvision-9mm-kit-top-view-smaller.b34753dc",
+  "ext": "webp",
+  "widths": [
+   459
+  ],
+  "width": 459,
+  "height": 562,
+  "plate": "#ffffff"
+ },
+ "2024_08_640-320-thermal-core-800x800-contrast1-1.webp": {
+  "base": "/assets/catalog/truvision-320/640-320-thermal-core-800x800-contrast1-1.cae1e51b",
+  "ext": "webp",
+  "widths": [
+   480,
+   510
+  ],
+  "width": 510,
+  "height": 514,
+  "plate": "none"
+ },
+ "2024_08_truevision-core-1280.webp": {
+  "base": "/assets/catalog/truvision-320/truevision-core-1280.fae93a5b",
+  "ext": "webp",
+  "widths": [
+   480,
+   665
+  ],
+  "width": 665,
+  "height": 542,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision640-50-Kit-sideview-smaller.webp": {
+  "base": "/assets/catalog/truvision-640-50-kit/truvision640-50-kit-sideview-smaller.abf89f4c",
+  "ext": "webp",
+  "widths": [
+   480,
+   576
+  ],
+  "width": 576,
+  "height": 469,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision640-50-Kit-topview-smaller-600x600-1.webp": {
+  "base": "/assets/catalog/truvision-640-50-kit/truvision640-50-kit-topview-smaller-600x600-1.4d4d10b7",
+  "ext": "webp",
+  "widths": [
+   267
+  ],
+  "width": 267,
+  "height": 333,
+  "plate": "#ffffff"
+ },
+ "2024_08_ThruVision640-50-Kit-frontview-smaller-600x600-1.webp": {
+  "base": "/assets/catalog/truvision-640-50-kit/truvision640-50-kit-frontview-smaller-600x600-1.fa42c4da",
+  "ext": "webp",
+  "widths": [
+   261
+  ],
+  "width": 261,
+  "height": 267,
+  "plate": "#ffffff"
+ },
+ "2026_03_truvision-core-new-design-5.webp": {
+  "base": "/assets/catalog/truvision-640-pro/truvision-core-new-design-5.6ae22292",
+  "ext": "webp",
+  "widths": [
+   480,
+   648
+  ],
+  "width": 648,
+  "height": 550,
+  "plate": "none"
+ },
+ "2026_03_truvision-core-new-design.webp": {
+  "base": "/assets/catalog/truvision-640-pro/truvision-core-new-design.da21074a",
+  "ext": "webp",
+  "widths": [
+   480,
+   640
+  ],
+  "width": 640,
+  "height": 536,
+  "plate": "none"
+ },
+ "2026_03_TruVision-core-new-design-2-600x600-1.webp": {
+  "base": "/assets/catalog/truvision-640-pro/truvision-core-new-design-2-600x600-1.a25f4a30",
+  "ext": "webp",
+  "widths": [
+   480
+  ],
+  "width": 497,
+  "height": 418,
+  "plate": "none"
+ },
+ "2026_03_truvision-core-new-design-3.webp": {
+  "base": "/assets/catalog/truvision-640-pro/truvision-core-new-design-3.e9c5a08a",
+  "ext": "webp",
+  "widths": [
+   480,
+   700
+  ],
+  "width": 700,
+  "height": 596,
+  "plate": "none"
+ },
+ "2026_03_truvision-core-new-design-8.webp": {
+  "base": "/assets/catalog/truvision-640-pro/truvision-core-new-design-8.23abf8f8",
+  "ext": "webp",
+  "widths": [
+   480,
+   576
+  ],
+  "width": 576,
+  "height": 576,
+  "plate": "none"
+ },
+ "2024_06_3a14fb664936c97c1b0b1b9417e40ee5.png": {
+  "base": "/assets/catalog/xga039/view-1.d2cd40bd",
+  "ext": "webp",
+  "widths": [
+   269
+  ],
+  "width": 269,
+  "height": 178,
+  "plate": "none"
+ },
+ "2024_06_f7e73b207debedb6fe82af2a0af5751b.png": {
+  "base": "/assets/catalog/xga039/view-2.23b53b53",
+  "ext": "webp",
+  "widths": [
+   269
+  ],
+  "width": 269,
+  "height": 178,
+  "plate": "none"
+ },
+ "2024_06_d9760b0b34786b239daadea55af384c7.png": {
+  "base": "/assets/catalog/xga039/view-3.48e4d778",
+  "ext": "webp",
+  "widths": [
+   263
+  ],
+  "width": 263,
+  "height": 174,
+  "plate": "none"
+ },
+ "2024_06_4133376966de8df7d53cb660f4999695.png": {
+  "base": "/assets/catalog/xga039/view-4.da1d4a10",
+  "ext": "webp",
+  "widths": [
+   226
+  ],
+  "width": 226,
+  "height": 195,
+  "plate": "none"
+ },
+ "2024_06_4a856b880c147182d0f3f029c6182fa2.png": {
+  "base": "/assets/catalog/xga061/view-1.ff58d7a2",
+  "ext": "webp",
+  "widths": [
+   294
+  ],
+  "width": 294,
+  "height": 193,
+  "plate": "none"
+ },
+ "2024_06_348ac08428dff746862031d7cc740bab.png": {
+  "base": "/assets/catalog/xga061/view-2.25c47103",
+  "ext": "webp",
+  "widths": [
+   237
+  ],
+  "width": 237,
+  "height": 187,
+  "plate": "none"
+ },
+ "2024_06_7ef3620f00496cb9efc84f9fd2dae4a6.png": {
+  "base": "/assets/catalog/xga061/view-3.0d58ed91",
+  "ext": "webp",
+  "widths": [
+   294
+  ],
+  "width": 294,
+  "height": 193,
+  "plate": "none"
+ },
+ "2024_06_9c7177389f1f2895beb929deddbbbac6.png": {
+  "base": "/assets/catalog/xga061/view-4.3561d090",
+  "ext": "webp",
+  "widths": [
+   291
+  ],
+  "width": 291,
+  "height": 192,
+  "plate": "none"
+ },
+ "2024_06_218865ce39ee57b5bda805c67ac12f0a.png": {
+  "base": "/assets/catalog/xga061/view-5.c682ffde",
+  "ext": "webp",
+  "widths": [
+   253
+  ],
+  "width": 253,
+  "height": 198,
+  "plate": "none"
+ },
+ "cover:aemc-technologies-to-exhibit-at-product-development-expo-2026": {
+  "base": "/assets/catalog/news/product-development-expo-2026.5ba40a34",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "width": 1200,
+  "height": 630,
+  "plate": "#0769a1"
+ },
+ "cover:aemc-technologies-presents-next-generation-thermal-cores-at-drone-security-expo-2026-in-krakow": {
+  "base": "/assets/catalog/news/drone-security-expo-2026-krakow.43d782c3",
+  "ext": "webp",
+  "widths": [
+   480,
+   960
+  ],
+  "width": 1000,
+  "height": 750,
+  "plate": "#686968"
+ },
+ "cover:thermal-cores-and-ai-vision-for-dominance": {
+  "base": "/assets/catalog/news/evolution-of-compact-thermal-cores.fed73a6b",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "width": 1200,
+  "height": 630,
+  "plate": "#070d0b"
+ },
+ "news_Edge-AI-Platform-Agnostic-Deployment.webp": {
+  "base": "/assets/catalog/news/edge-ai-platform-agnostic-deployment.0c29d284",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "width": 1200,
+  "height": 630,
+  "plate": "#65737e"
+ },
+ "news_Functional-Block-Diagram-of-a-System-on-Chip-.webp": {
+  "base": "/assets/catalog/news/functional-block-diagram-of-a-system-on-chip.c10f5c36",
+  "ext": "webp",
+  "widths": [
+   480,
+   900
+  ],
+  "width": 900,
+  "height": 881,
+  "plate": "#7da0c0"
+ },
+ "news_Legacy-vs.-Modern-Resolution-Scaling.webp": {
+  "base": "/assets/catalog/news/legacy-vs-modern-resolution-scaling.00be4271",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "width": 1200,
+  "height": 630,
+  "plate": "#0a100e"
+ },
+ "news_edge-processed-perception-imaging-1003x800.webp": {
+  "base": "/assets/catalog/news/edge-processed-perception-imaging-1003x800.0dcb810d",
+  "ext": "webp",
+  "widths": [
+   480,
+   960
+  ],
+  "width": 1003,
+  "height": 800,
+  "plate": "#333c53"
+ },
+ "news_legacy-vs-modern-tactical-thermal-detection-1.webp": {
+  "base": "/assets/catalog/news/legacy-vs-modern-tactical-thermal-detection-1.2b396d89",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1126
+  ],
+  "width": 1126,
+  "height": 397,
+  "plate": "#626262"
+ },
+ "news_multi-spectrum-sensor-fusion-comparison.webp": {
+  "base": "/assets/catalog/news/multi-spectrum-sensor-fusion-comparison.25af4d06",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 365,
+  "plate": "#737757"
+ },
+ "news_night-vision-perception-computer-performance-1.webp": {
+  "base": "/assets/catalog/news/night-vision-perception-computer-performance-1.a2aae033",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1124
+  ],
+  "width": 1124,
+  "height": 342,
+  "plate": "#5f5c6e"
+ },
+ "news_perception-computer-imaging-demo.webp": {
+  "base": "/assets/catalog/news/perception-computer-imaging-demo.ad8102ef",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 533,
+  "plate": "#323233"
+ },
+ "news_tactical-urban-isr-visible-spectrum-baseline-1200x800.webp": {
+  "base": "/assets/catalog/news/tactical-urban-isr-visible-spectrum-baseline-120.b88ab27f",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "plate": "#6f7677"
+ }
+}

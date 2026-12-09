@@ -1,0 +1,88 @@
+{
+  "slug": "erg1045-the-ultimate-thermal-isp-and-ai-processor",
+  "category": "media-processors",
+  "name": "ERG1045",
+  "sku": "ERG1045",
+  "highlights": [
+    "Quad-core A53",
+    "4 TOPS NPU",
+    "CEVA XM6 DSP",
+    "1280 thermal ISP",
+    "4K@30 low light",
+    "H.264/265"
+  ],
+  "specs": [
+    {
+      "title": "Processing",
+      "rows": [
+        {
+          "label": "CPU",
+          "value": "Quad-core A53"
+        },
+        {
+          "label": "Co-processor",
+          "value": "600 MHz RISC"
+        },
+        {
+          "label": "DSP",
+          "value": "CEVA XM6"
+        },
+        {
+          "label": "NPU",
+          "value": "Gen2, 4 TOPS"
+        }
+      ]
+    },
+    {
+      "title": "Vision and video",
+      "rows": [
+        {
+          "label": "Thermal imaging",
+          "value": "1280 resolution"
+        },
+        {
+          "label": "CMOS vision",
+          "value": "4K@30 low-light ISP processing"
+        },
+        {
+          "label": "Video codecs",
+          "value": "H.264/265 encoding and decoding"
+        }
+      ]
+    },
+    {
+      "title": "Security and links",
+      "rows": [
+        {
+          "label": "Hardware security",
+          "value": "AES, DES, 3DES, RSA"
+        },
+        {
+          "label": "Interfaces",
+          "value": "USB 3.2, CAN, multiple MIPI lanes",
+          "key": "interface"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_Erglon-procesors-erg1045.webp",
+      "alt": "The ERG1045 processor, top and ball-grid underside"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "truvision-640-pro",
+    "truvision-1280-pro-max"
+  ],
+  "summary": "The ultimate thermal ISP and AI processor: a quad-core A53 CPU, a 600 MHz RISC co-processor, a CEVA XM6 DSP and a 4 TOPS NPU in one SoC.",
+  "description_md": "The ERG1045 by AEMC Technologies is a highly integrated, feature-rich System-on-a-Chip (SoC) built to power the next generation of advanced vision platforms. It is designed for high-end professional security, smart transportation, robotics and other advanced applications.\n\nBy pairing a robust quad-core A53 processor with a dedicated Gen2 4-TOPS Neural Processing Unit (NPU) and a CEVA XM6 DSP, it processes complex AI detection algorithms right at the edge with zero latency.\n\nThe ERG1045 handles both 1280-resolution thermal imaging and 4K@30 low-light CMOS vision, for clear, actionable data in pitch-black, high-contrast or visually obscured environments. It adds H.264/265 encoding and decoding.\n\nIt also provides military-grade data protection with a comprehensive hardware security subsystem (AES, DES, 3DES, RSA) and ultra-flexible integration via a massive array of I/O interfaces (USB 3.2, CAN, multiple MIPI lanes).\n\n## Why choose the ERG1045?\n\nIt replaces multiple discrete components with a single, highly efficient SoC, lowering your BOM costs, accelerating your time-to-market, and giving your products the ultimate competitive edge in AI and thermal detection.\n\n## Applications\n\n- High-end smart surveillance\n- Industrial inspection drones\n- Advanced thermal imaging systems",
+  "sort_order": 10
+}

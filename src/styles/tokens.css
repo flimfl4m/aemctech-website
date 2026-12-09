@@ -1,0 +1,34 @@
+/* Fonts, palette and type: shared by the site and the admin. */
+@font-face { font-family: 'Archivo W'; src: url('../assets/fonts/archivo-118.woff2') format('woff2'); font-weight: 600 800; font-display: swap; }
+@font-face { font-family: 'Plex'; src: url('../assets/fonts/plex-sans-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Plex'; src: url('../assets/fonts/plex-sans-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Plex Mono'; src: url('../assets/fonts/plex-mono-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Plex Mono'; src: url('../assets/fonts/plex-mono-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+/* Fallbacks with the same measure, so the swap does not move the page. */
+@font-face { font-family: 'Archivo F'; src: local('Arial Bold'), local('Arimo Bold'), local('Liberation Sans Bold'); size-adjust: 117.5%; ascent-override: 75.1%; descent-override: 17.6%; line-gap-override: 0%; }
+@font-face { font-family: 'Plex F'; font-weight: 600; src: local('Arial Bold'), local('Arimo Bold'), local('Liberation Sans Bold'); size-adjust: 95.9%; ascent-override: 106.9%; descent-override: 28.7%; line-gap-override: 0%; }
+@font-face { font-family: 'Plex F'; font-weight: 400; src: local('Arial'), local('Arimo'), local('Liberation Sans'); size-adjust: 100.9%; ascent-override: 101.6%; descent-override: 27.3%; line-gap-override: 0%; }
+
+@theme {
+  --color-paper: #f4f6fa; --color-sheet: #ffffff; --color-vellum: #e7ebf3; --color-line: #c3ccdc; --color-graphite: #56657f;
+  --color-body: #324a6d; --color-ink: #0a1830; --color-navy: #1c244b; --color-blueprint: #0d1a3a; --color-chalk: #eaf0ff; --color-chalk-dim: #a9b8da;
+  --color-blue: #467ff7; --color-blue-deep: #2b5fe0; --color-cyan: #00d0f8; --color-amber: #f8a800; --color-ok: #17855a; --color-alert: #c42f2a;
+  /* the public site's night: grounds, links on them, rules on paper, links on a light set */
+  --color-night: #060d20; --color-sky: #9dbbff; --color-hair: #d3dae6; --color-link-set: #1f4dc4;
+  --font-display: 'Archivo W', 'Archivo F', Arial, sans-serif;
+  --font-sans: 'Plex', 'Plex F', Arial, sans-serif;
+  --font-mono: 'Plex Mono', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace;
+}
+:root {
+  --paper: var(--color-paper); --sheet: var(--color-sheet); --vellum: var(--color-vellum); --line: var(--color-line); --graphite: var(--color-graphite);
+  --body: var(--color-body); --ink: var(--color-ink); --navy: var(--color-navy); --blueprint: var(--color-blueprint); --chalk: var(--color-chalk); --chalk-dim: var(--color-chalk-dim);
+  --blue: var(--color-blue); --blue-deep: var(--color-blue-deep); --cyan: var(--color-cyan); --amber: var(--color-amber); --ok: var(--color-ok); --alert: var(--color-alert);
+  --night: var(--color-night); --sky: var(--color-sky); --hair: var(--color-hair); --link-set: var(--color-link-set);
+  /* the palette of the thermal pictures, from the logo's navy to its amber: only for a mark that says "you are here" */
+  --heat: linear-gradient(90deg, #2a2c86, #7b2fa0 28%, #db4a5b 56%, #f8a800 82%, #fff4cf);
+  --gut: clamp(1.25rem, 4.2vw, 4.5rem); --head: 4.5rem; --sec: clamp(4.5rem, 9vw, 8.5rem);
+  --slide: cubic-bezier(0.16, 0.84, 0.24, 1);
+  /* what drawings and text use on the current ground */
+  --g: var(--paper); --fg: var(--ink); --tx: var(--body); --dim: var(--graphite); --rule: var(--line); --acc: var(--blue-deep); --grid: rgb(70 100 160 / 0.07);
+}
+.on-blueprint { --g: var(--blueprint); --fg: var(--chalk); --tx: #d3ddf6; --dim: var(--chalk-dim); --rule: #33457a; --acc: #8fb2ff; --grid: rgb(140 170 255 / 0.085); background-color: var(--blueprint); color: var(--tx); }

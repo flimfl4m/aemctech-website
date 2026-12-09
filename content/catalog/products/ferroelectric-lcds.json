@@ -1,0 +1,28 @@
+{
+  "slug": "ferroelectric-lcds",
+  "category": "components",
+  "name": "Ferroelectric LCDs",
+  "sku": "Ferroelectric",
+  "highlights": [],
+  "specs": [],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_4.png",
+      "alt": "Ferroelectric LCD modules on a pale ground"
+    }
+  ],
+  "documents": [],
+  "related": [
+    "quad-vga-flcd-module",
+    "leds-for-lighting"
+  ],
+  "summary": "Ferroelectric LCDs for your own products. Request a quote for your application.",
+  "description_md": "",
+  "sort_order": 10
+}

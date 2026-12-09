@@ -1,0 +1,104 @@
+{
+  "slug": "quad-vga-flcd-module",
+  "category": "flcos-displays",
+  "name": "Quad-VGA FLCD Module FL1401",
+  "sku": "FL1401",
+  "highlights": [
+    "1280 × 960",
+    "16.78 million colors",
+    "RGB888",
+    "17.6 × 14.9 × 9.7 mm",
+    "≈ 360 mW"
+  ],
+  "specs": [
+    {
+      "title": "Display",
+      "rows": [
+        {
+          "label": "Resolution",
+          "value": "Quad-VGA (1280 × 960)",
+          "key": "resolution"
+        },
+        {
+          "label": "Colors",
+          "value": "16.78 million"
+        },
+        {
+          "label": "Input",
+          "value": "RGB888",
+          "key": "interface"
+        }
+      ]
+    },
+    {
+      "title": "Physical",
+      "rows": [
+        {
+          "label": "Size",
+          "value": "17.6 × 14.9 × 9.7 mm",
+          "key": "dimensions"
+        },
+        {
+          "label": "Power consumption",
+          "value": "Approximately 360 mW",
+          "key": "power"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "−10 °C to 70 °C"
+        }
+      ]
+    }
+  ],
+  "spec_tables": [],
+  "price_cents": null,
+  "sale_price_cents": null,
+  "video_url": "",
+  "fov_h": null,
+  "fov_v": null,
+  "images": [
+    {
+      "file": "2024_06_01.jpg",
+      "alt": "FL1401 module with callouts: electrode, pin 1, pin 45 and the FPC insert direction"
+    },
+    {
+      "file": "2024_06_4.png",
+      "alt": "Ferroelectric LCD modules"
+    },
+    {
+      "file": "2024_06_02.jpg",
+      "alt": "Underside of the FL1401 module with the FPC connector and its lock lever"
+    },
+    {
+      "file": "2024_06_2.jpg",
+      "alt": "Line drawing of the FL1401 module"
+    },
+    {
+      "file": "2024_06_1.jpg",
+      "alt": "FL1401 dimension drawing, top view"
+    },
+    {
+      "file": "2024_06_3.jpg",
+      "alt": "FL1401 dimension drawing, front view"
+    },
+    {
+      "file": "2024_06_4.jpg",
+      "alt": "FL1401 dimension drawing, side view"
+    }
+  ],
+  "documents": [
+    {
+      "title": "FL1401 specification",
+      "kind": "datasheet",
+      "file_path": "/files/fl1401-quad-vga-specification.pdf"
+    }
+  ],
+  "related": [
+    "ferroelectric-lcds",
+    "hd036",
+    "xga039"
+  ],
+  "summary": "A ferroelectric liquid crystal on silicon (FLCOS) module with a Quad-VGA display (1280 × 960) and 16.78 million colors.",
+  "description_md": "This module uses ferroelectric liquid crystal on silicon (FLCOS) technology to deliver a high-resolution Quad-VGA display (1280 × 960) with exceptional color depth and clarity. It is designed for precision and efficiency, for innovators who want to integrate high-quality, reliable display technology into their products.\n\nIdeal for advanced automotive displays, high-precision cameras and next-generation wearable devices, it offers:\n\n- **High resolution:** Quad-VGA (1280 × 960) for crystal-clear visuals\n- **Superior color quality:** 16.78 million colors with RGB888 input\n- **Compact design:** lightweight and compact (17.6 × 14.9 × 9.7 mm), perfect for space-constrained applications\n- **Energy efficiency:** low power consumption at approximately 360 mW\n- **Robust performance:** operates effectively in a wide temperature range (−10 °C to 70 °C)\n\nThe full specification is in the document below.",
+  "sort_order": 10
+}
